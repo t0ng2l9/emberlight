@@ -1,0 +1,162 @@
+[
+  {
+    "level": 2,
+    "title": "种子工坊",
+    "tokens": [
+      "mode:custom",
+      "card:thermal_core",
+      "card:conductor",
+      "card:arc_pylon_card"
+    ]
+  },
+  {
+    "level": 3,
+    "title": "雾中低语",
+    "tokens": [
+      "keeper:mistweaver",
+      "mode:daily",
+      "card:beacon_mortar",
+      "card:dusk_censer_card"
+    ]
+  },
+  {
+    "level": 4,
+    "title": "逐光引路",
+    "tokens": [
+      "card:flare_pylon_card",
+      "card:hex_snare_card",
+      "relic:quick_satchel",
+      "consumable:pot_draw"
+    ]
+  },
+  {
+    "level": 5,
+    "title": "钢铁壁垒",
+    "tokens": [
+      "keeper:ironwarden",
+      "card:prism_relay_card",
+      "card:bastion_turret_card"
+    ]
+  },
+  {
+    "level": 6,
+    "title": "机动战术",
+    "tokens": [
+      "card:tactical_shift",
+      "card:signal_flare",
+      "card:mirror_pylon"
+    ]
+  },
+  {
+    "level": 7,
+    "title": "猎手散射",
+    "tokens": [
+      "card:split_shot",
+      "card:miasma_pool_card",
+      "relic:war_drum"
+    ]
+  },
+  {
+    "level": 8,
+    "title": "暗影捕猎",
+    "tokens": [
+      "card:iron_bastion_card",
+      "relic:silver_gear",
+      "consumable:pot_haste"
+    ]
+  },
+  {
+    "level": 9,
+    "title": "绝境之力",
+    "tokens": [
+      "card:last_stand",
+      "relic:blood_lantern"
+    ]
+  },
+  {
+    "level": 10,
+    "title": "幽林机关",
+    "tokens": [
+      "card:overcharge_coil",
+      "relic:trap_kit",
+      "consumable:pot_hex",
+      "event:ev_mycelium_web"
+    ]
+  },
+  {
+    "level": 11,
+    "title": "余烬传火",
+    "tokens": [
+      "relic:pocket_furnace",
+      "card:beam_sweep"
+    ]
+  },
+  {
+    "level": 12,
+    "title": "永冬掌控",
+    "tokens": [
+      "card:shadow_ward",
+      "relic:frost_heart",
+      "consumable:pot_rewind"
+    ]
+  },
+  {
+    "level": 13,
+    "title": "雷霆王冠",
+    "tokens": [
+      "card:bulwark_refit",
+      "relic:storm_crown"
+    ]
+  },
+  {
+    "level": 14,
+    "title": "魔镜余音",
+    "tokens": [
+      "relic:mirror_shard"
+    ]
+  },
+  {
+    "level": 15,
+    "title": "超频核心",
+    "tokens": [
+      "relic:overclock_heart"
+    ]
+  },
+  {
+    "level": 16,
+    "title": "稳光沙漏",
+    "tokens": [
+      "relic:chrono_sand"
+    ]
+  },
+  {
+    "level": 17,
+    "title": "匠神印玺",
+    "tokens": [
+      "relic:architect_seal"
+    ]
+  },
+  {
+    "level": 18,
+    "title": "禁忌扳手",
+    "tokens": [
+      "relic:unbounded_wrench",
+      "relic:eternal_pyre"
+    ]
+  },
+  {
+    "level": 19,
+    "title": "深渊棱镜",
+    "tokens": [
+      "relic:overdrive_core",
+      "relic:abyssal_prism"
+    ]
+  },
+  {
+    "level": 20,
+    "title": "血祭觉醒",
+    "tokens": [
+      "relic:blood_beacon"
+    ]
+  }
+]

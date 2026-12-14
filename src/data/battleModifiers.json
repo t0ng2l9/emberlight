@@ -1,0 +1,57 @@
+[
+  {
+    "id": "dense_fog",
+    "name": "浓雾压境",
+    "description": "初始雾潮+1，但暗格陷阱与法术暴击率+20%。",
+    "effects": [
+      { "kind": "fogTideStartAdd", "value": 1 },
+      { "kind": "darkCritAdd", "value": 0.2 }
+    ]
+  },
+  {
+    "id": "tide_shift",
+    "name": "潮汐改道",
+    "description": "第2波起敌人改道进袭，每波清波额外+10物资。",
+    "effects": [
+      { "kind": "tideShiftSpawn" },
+      { "kind": "waveClearSuppliesAdd", "value": 10 }
+    ]
+  },
+  {
+    "id": "blood_moon",
+    "name": "血月潮汐",
+    "description": "敌人移速+20%，每次击杀额外+2物资。",
+    "effects": [
+      { "kind": "enemySpeedMul", "value": 1.2 },
+      { "kind": "killSupplies", "value": 2 }
+    ]
+  },
+  {
+    "id": "lighthouse_overheat",
+    "name": "灯塔过热",
+    "description": "主光束转速减半，但光束内塔伤害加成提升至×1.4。",
+    "effects": [
+      { "kind": "beamTurnMul", "value": 0.5 },
+      { "kind": "beamDamageMulSet", "value": 1.4 }
+    ]
+  },
+  {
+    "id": "ember_gale",
+    "name": "余烬狂风",
+    "description": "飞行敌人移速+15%，火与雷元素伤害+20%。",
+    "effects": [
+      { "kind": "flyingSpeedMul", "value": 1.15 },
+      { "kind": "elementDamageMul", "element": "fire", "value": 1.2 },
+      { "kind": "elementDamageMul", "element": "lightning", "value": 1.2 }
+    ]
+  },
+  {
+    "id": "shattered_braziers",
+    "name": "熄火遗迹",
+    "description": "地图所有火盆开局自动点亮，但敌人生命+15%。",
+    "effects": [
+      { "kind": "startLitBraziers" },
+      { "kind": "enemyHpMul", "value": 1.15 }
+    ]
+  }
+]

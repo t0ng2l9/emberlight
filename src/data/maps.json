@@ -1,0 +1,1995 @@
+[
+  {
+    "id": "a1_m1",
+    "act": 1,
+    "kind": "normal",
+    "name": "灯塔码头",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 5
+        },
+        {
+          "col": 6,
+          "row": 5
+        },
+        {
+          "col": 6,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 8
+        },
+        {
+          "col": 19,
+          "row": 8
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 3,
+        "row": 9
+      },
+      {
+        "col": 10,
+        "row": 6
+      },
+      {
+        "col": 16,
+        "row": 3
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 7,
+        "row": 2,
+        "kind": "mire"
+      },
+      {
+        "col": 13,
+        "row": 5,
+        "kind": "mire"
+      },
+      {
+        "col": 4,
+        "row": 4,
+        "kind": "highground"
+      },
+      {
+        "col": 7,
+        "row": 3,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 11,
+        "row": 3,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_m2",
+    "act": 1,
+    "kind": "normal",
+    "name": "潮汐栈道",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 1
+        },
+        {
+          "col": 4,
+          "row": 1
+        },
+        {
+          "col": 4,
+          "row": 9
+        },
+        {
+          "col": 9,
+          "row": 9
+        },
+        {
+          "col": 9,
+          "row": 3
+        },
+        {
+          "col": 15,
+          "row": 3
+        },
+        {
+          "col": 15,
+          "row": 10
+        },
+        {
+          "col": 19,
+          "row": 10
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 7,
+        "row": 6
+      },
+      {
+        "col": 12,
+        "row": 1
+      },
+      {
+        "col": 17,
+        "row": 7
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 6,
+        "row": 9,
+        "kind": "mire"
+      },
+      {
+        "col": 14,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "kind": "highground"
+      },
+      {
+        "col": 5,
+        "row": 7,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 8,
+        "row": 8,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_m3",
+    "act": 1,
+    "kind": "normal",
+    "name": "回潮湾",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 2
+        },
+        {
+          "col": 16,
+          "row": 2
+        },
+        {
+          "col": 16,
+          "row": 5
+        },
+        {
+          "col": 3,
+          "row": 5
+        },
+        {
+          "col": 3,
+          "row": 9
+        },
+        {
+          "col": 19,
+          "row": 9
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 8,
+        "row": 0
+      },
+      {
+        "col": 10,
+        "row": 7
+      },
+      {
+        "col": 18,
+        "row": 4
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 16,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 3,
+        "row": 9,
+        "kind": "mire"
+      },
+      {
+        "col": 14,
+        "row": 3,
+        "kind": "highground"
+      },
+      {
+        "col": 4,
+        "row": 7,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 4,
+        "row": 3,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_m4",
+    "act": 1,
+    "kind": "normal",
+    "name": "礁石堤岸",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 10
+        },
+        {
+          "col": 5,
+          "row": 10
+        },
+        {
+          "col": 5,
+          "row": 3
+        },
+        {
+          "col": 10,
+          "row": 3
+        },
+        {
+          "col": 10,
+          "row": 8
+        },
+        {
+          "col": 15,
+          "row": 8
+        },
+        {
+          "col": 15,
+          "row": 1
+        },
+        {
+          "col": 19,
+          "row": 1
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 2,
+        "row": 6
+      },
+      {
+        "col": 12,
+        "row": 5
+      },
+      {
+        "col": 17,
+        "row": 10
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 6,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 14,
+        "row": 8,
+        "kind": "mire"
+      },
+      {
+        "col": 3,
+        "row": 9,
+        "kind": "highground"
+      },
+      {
+        "col": 6,
+        "row": 4,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 9,
+        "row": 5,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_m5",
+    "act": 1,
+    "kind": "normal",
+    "name": "双岔滩",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 3
+        },
+        {
+          "col": 9,
+          "row": 3
+        },
+        {
+          "col": 9,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 9
+        },
+        {
+          "col": 9,
+          "row": 9
+        },
+        {
+          "col": 9,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 4,
+        "row": 6
+      },
+      {
+        "col": 14,
+        "row": 3
+      },
+      {
+        "col": 14,
+        "row": 9
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 8,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 6,
+        "kind": "mire"
+      },
+      {
+        "col": 8,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 10,
+        "row": 7,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 7,
+        "row": 8,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_m6",
+    "act": 1,
+    "kind": "normal",
+    "name": "北岸哨口",
+    "paths": [
+      [
+        {
+          "col": 10,
+          "row": 0
+        },
+        {
+          "col": 10,
+          "row": 4
+        },
+        {
+          "col": 4,
+          "row": 4
+        },
+        {
+          "col": 4,
+          "row": 8
+        },
+        {
+          "col": 12,
+          "row": 8
+        },
+        {
+          "col": 12,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 7,
+        "row": 6
+      },
+      {
+        "col": 15,
+        "row": 3
+      },
+      {
+        "col": 2,
+        "row": 10
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 4,
+        "row": 5,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 8,
+        "kind": "mire"
+      },
+      {
+        "col": 5,
+        "row": 6,
+        "kind": "highground"
+      },
+      {
+        "col": 8,
+        "row": 3,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 10,
+        "row": 7,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a1_boss",
+    "act": 1,
+    "kind": "boss",
+    "name": "雾海崖口",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 6
+        },
+        {
+          "col": 3,
+          "row": 6
+        },
+        {
+          "col": 3,
+          "row": 1
+        },
+        {
+          "col": 9,
+          "row": 1
+        },
+        {
+          "col": 9,
+          "row": 10
+        },
+        {
+          "col": 15,
+          "row": 10
+        },
+        {
+          "col": 15,
+          "row": 3
+        },
+        {
+          "col": 19,
+          "row": 3
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 6,
+        "row": 5
+      },
+      {
+        "col": 12,
+        "row": 6
+      },
+      {
+        "col": 18,
+        "row": 8
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 9,
+        "row": 1,
+        "kind": "mire"
+      },
+      {
+        "col": 14,
+        "row": 10,
+        "kind": "mire"
+      },
+      {
+        "col": 2,
+        "row": 4,
+        "kind": "highground"
+      },
+      {
+        "col": 4,
+        "row": 2,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 8,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m1",
+    "act": 2,
+    "kind": "normal",
+    "name": "碎冰湾",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 2
+        },
+        {
+          "col": 8,
+          "row": 2
+        },
+        {
+          "col": 8,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 10
+        },
+        {
+          "col": 8,
+          "row": 10
+        },
+        {
+          "col": 8,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 4,
+        "row": 6
+      },
+      {
+        "col": 14,
+        "row": 9
+      },
+      {
+        "col": 14,
+        "row": 3
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 8,
+        "row": 2,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 6,
+        "kind": "mire"
+      },
+      {
+        "col": 9,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 6,
+        "row": 3,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 6,
+        "row": 9,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m2",
+    "act": 2,
+    "kind": "normal",
+    "name": "冻港航道",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 6
+        },
+        {
+          "col": 5,
+          "row": 6
+        },
+        {
+          "col": 5,
+          "row": 1
+        },
+        {
+          "col": 14,
+          "row": 1
+        },
+        {
+          "col": 14,
+          "row": 10
+        },
+        {
+          "col": 19,
+          "row": 10
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 9,
+        "row": 6
+      },
+      {
+        "col": 2,
+        "row": 2
+      },
+      {
+        "col": 17,
+        "row": 5
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 7,
+        "row": 1,
+        "kind": "mire"
+      },
+      {
+        "col": 14,
+        "row": 5,
+        "kind": "mire"
+      },
+      {
+        "col": 3,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 6,
+        "row": 2,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 12,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m3",
+    "act": 2,
+    "kind": "normal",
+    "name": "螺旋冰涡",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 0
+        },
+        {
+          "col": 18,
+          "row": 0
+        },
+        {
+          "col": 18,
+          "row": 10
+        },
+        {
+          "col": 2,
+          "row": 10
+        },
+        {
+          "col": 2,
+          "row": 3
+        },
+        {
+          "col": 14,
+          "row": 3
+        },
+        {
+          "col": 14,
+          "row": 7
+        },
+        {
+          "col": 8,
+          "row": 7
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 6,
+        "row": 5
+      },
+      {
+        "col": 10,
+        "row": 5
+      },
+      {
+        "col": 16,
+        "row": 8
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 18,
+        "row": 8,
+        "kind": "mire"
+      },
+      {
+        "col": 2,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 13,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 6,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m4",
+    "act": 2,
+    "kind": "normal",
+    "name": "三冰裂口",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 1
+        },
+        {
+          "col": 7,
+          "row": 1
+        },
+        {
+          "col": 7,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 11
+        },
+        {
+          "col": 7,
+          "row": 11
+        },
+        {
+          "col": 7,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 13,
+          "row": 11
+        },
+        {
+          "col": 13,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 3,
+        "row": 6
+      },
+      {
+        "col": 11,
+        "row": 3
+      },
+      {
+        "col": 16,
+        "row": 9
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 7,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 6,
+        "kind": "mire"
+      },
+      {
+        "col": 8,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 12,
+        "row": 7,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 5,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m5",
+    "act": 2,
+    "kind": "normal",
+    "name": "逆流冰渠",
+    "paths": [
+      [
+        {
+          "col": 19,
+          "row": 1
+        },
+        {
+          "col": 2,
+          "row": 1
+        },
+        {
+          "col": 2,
+          "row": 6
+        },
+        {
+          "col": 17,
+          "row": 6
+        },
+        {
+          "col": 17,
+          "row": 10
+        },
+        {
+          "col": 0,
+          "row": 10
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 9,
+        "row": 3
+      },
+      {
+        "col": 9,
+        "row": 8
+      },
+      {
+        "col": 19,
+        "row": 4
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 2,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 17,
+        "row": 9,
+        "kind": "mire"
+      },
+      {
+        "col": 16,
+        "row": 8,
+        "kind": "highground"
+      },
+      {
+        "col": 3,
+        "row": 2,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 4,
+        "row": 5,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_m6",
+    "act": 2,
+    "kind": "normal",
+    "name": "锯齿冰脊",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 8
+        },
+        {
+          "col": 4,
+          "row": 8
+        },
+        {
+          "col": 4,
+          "row": 2
+        },
+        {
+          "col": 8,
+          "row": 2
+        },
+        {
+          "col": 8,
+          "row": 9
+        },
+        {
+          "col": 12,
+          "row": 9
+        },
+        {
+          "col": 12,
+          "row": 2
+        },
+        {
+          "col": 16,
+          "row": 2
+        },
+        {
+          "col": 16,
+          "row": 8
+        },
+        {
+          "col": 19,
+          "row": 8
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 6,
+        "row": 5
+      },
+      {
+        "col": 14,
+        "row": 5
+      },
+      {
+        "col": 10,
+        "row": 11
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 8,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 6,
+        "row": 3,
+        "kind": "highground"
+      },
+      {
+        "col": 10,
+        "row": 8,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 14,
+        "row": 3,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a2_boss",
+    "act": 2,
+    "kind": "boss",
+    "name": "霜冠祭坛",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 2
+        },
+        {
+          "col": 10,
+          "row": 2
+        },
+        {
+          "col": 10,
+          "row": 9
+        }
+      ],
+      [
+        {
+          "col": 19,
+          "row": 2
+        },
+        {
+          "col": 10,
+          "row": 2
+        },
+        {
+          "col": 10,
+          "row": 9
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 5,
+        "row": 6
+      },
+      {
+        "col": 15,
+        "row": 6
+      },
+      {
+        "col": 10,
+        "row": 0
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 6,
+        "row": 2,
+        "kind": "mire"
+      },
+      {
+        "col": 10,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 9,
+        "row": 3,
+        "kind": "highground"
+      },
+      {
+        "col": 11,
+        "row": 1,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m1",
+    "act": 3,
+    "kind": "normal",
+    "name": "裂生林",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 3
+        },
+        {
+          "col": 5,
+          "row": 3
+        },
+        {
+          "col": 5,
+          "row": 8
+        },
+        {
+          "col": 11,
+          "row": 8
+        },
+        {
+          "col": 11,
+          "row": 5
+        },
+        {
+          "col": 19,
+          "row": 5
+        }
+      ],
+      [
+        {
+          "col": 14,
+          "row": 0
+        },
+        {
+          "col": 14,
+          "row": 5
+        },
+        {
+          "col": 19,
+          "row": 5
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 8,
+        "row": 10
+      },
+      {
+        "col": 16,
+        "row": 8
+      },
+      {
+        "col": 2,
+        "row": 6
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 5,
+        "row": 8,
+        "kind": "mire"
+      },
+      {
+        "col": 11,
+        "row": 5,
+        "kind": "mire"
+      },
+      {
+        "col": 13,
+        "row": 4,
+        "kind": "highground"
+      },
+      {
+        "col": 3,
+        "row": 4,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 6,
+        "row": 6,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m2",
+    "act": 3,
+    "kind": "normal",
+    "name": "枯藤迷径",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 1
+        },
+        {
+          "col": 3,
+          "row": 1
+        },
+        {
+          "col": 3,
+          "row": 10
+        },
+        {
+          "col": 7,
+          "row": 10
+        },
+        {
+          "col": 7,
+          "row": 1
+        },
+        {
+          "col": 11,
+          "row": 1
+        },
+        {
+          "col": 11,
+          "row": 10
+        },
+        {
+          "col": 15,
+          "row": 10
+        },
+        {
+          "col": 15,
+          "row": 1
+        },
+        {
+          "col": 19,
+          "row": 1
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 5,
+        "row": 5
+      },
+      {
+        "col": 9,
+        "row": 6
+      },
+      {
+        "col": 13,
+        "row": 5
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 7,
+        "row": 7,
+        "kind": "mire"
+      },
+      {
+        "col": 11,
+        "row": 10,
+        "kind": "mire"
+      },
+      {
+        "col": 5,
+        "row": 9,
+        "kind": "highground"
+      },
+      {
+        "col": 9,
+        "row": 2,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 13,
+        "row": 9,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m3",
+    "act": 3,
+    "kind": "normal",
+    "name": "孢子河谷",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 6
+        },
+        {
+          "col": 6,
+          "row": 6
+        },
+        {
+          "col": 6,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 6,
+          "row": 11
+        },
+        {
+          "col": 6,
+          "row": 6
+        },
+        {
+          "col": 6,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 2
+        },
+        {
+          "col": 13,
+          "row": 6
+        },
+        {
+          "col": 19,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 9,
+        "row": 5
+      },
+      {
+        "col": 3,
+        "row": 9
+      },
+      {
+        "col": 16,
+        "row": 3
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 6,
+        "row": 2,
+        "kind": "mire"
+      },
+      {
+        "col": 13,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 5,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 7,
+        "row": 3,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 11,
+        "row": 3,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m4",
+    "act": 3,
+    "kind": "normal",
+    "name": "幽菌双径",
+    "paths": [
+      [
+        {
+          "col": 2,
+          "row": 0
+        },
+        {
+          "col": 2,
+          "row": 9
+        },
+        {
+          "col": 8,
+          "row": 9
+        },
+        {
+          "col": 8,
+          "row": 3
+        },
+        {
+          "col": 14,
+          "row": 3
+        },
+        {
+          "col": 14,
+          "row": 9
+        },
+        {
+          "col": 19,
+          "row": 9
+        }
+      ],
+      [
+        {
+          "col": 19,
+          "row": 0
+        },
+        {
+          "col": 17,
+          "row": 0
+        },
+        {
+          "col": 17,
+          "row": 9
+        },
+        {
+          "col": 19,
+          "row": 9
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 5,
+        "row": 5
+      },
+      {
+        "col": 11,
+        "row": 6
+      },
+      {
+        "col": 11,
+        "row": 0
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 6,
+        "row": 9,
+        "kind": "mire"
+      },
+      {
+        "col": 13,
+        "row": 3,
+        "kind": "mire"
+      },
+      {
+        "col": 15,
+        "row": 7,
+        "kind": "highground"
+      },
+      {
+        "col": 16,
+        "row": 4,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 3,
+        "row": 7,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m5",
+    "act": 3,
+    "kind": "normal",
+    "name": "树心围廊",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 5
+        },
+        {
+          "col": 4,
+          "row": 5
+        },
+        {
+          "col": 4,
+          "row": 1
+        },
+        {
+          "col": 15,
+          "row": 1
+        },
+        {
+          "col": 15,
+          "row": 10
+        },
+        {
+          "col": 4,
+          "row": 10
+        },
+        {
+          "col": 4,
+          "row": 7
+        },
+        {
+          "col": 9,
+          "row": 7
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 9,
+        "row": 4
+      },
+      {
+        "col": 12,
+        "row": 7
+      },
+      {
+        "col": 1,
+        "row": 9
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 13,
+        "row": 1,
+        "kind": "mire"
+      },
+      {
+        "col": 10,
+        "row": 10,
+        "kind": "mire"
+      },
+      {
+        "col": 6,
+        "row": 8,
+        "kind": "highground"
+      },
+      {
+        "col": 3,
+        "row": 6,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 5,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_m6",
+    "act": 3,
+    "kind": "normal",
+    "name": "腐泥汇道",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 2
+        },
+        {
+          "col": 12,
+          "row": 2
+        },
+        {
+          "col": 12,
+          "row": 9
+        },
+        {
+          "col": 19,
+          "row": 9
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 9
+        },
+        {
+          "col": 7,
+          "row": 9
+        },
+        {
+          "col": 7,
+          "row": 5
+        },
+        {
+          "col": 12,
+          "row": 5
+        },
+        {
+          "col": 12,
+          "row": 9
+        },
+        {
+          "col": 19,
+          "row": 9
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 3,
+        "row": 5
+      },
+      {
+        "col": 16,
+        "row": 5
+      },
+      {
+        "col": 9,
+        "row": 11
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 9,
+        "row": 2,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 8,
+        "kind": "mire"
+      },
+      {
+        "col": 10,
+        "row": 3,
+        "kind": "highground"
+      },
+      {
+        "col": 11,
+        "row": 6,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 5,
+        "row": 8,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a3_boss",
+    "act": 3,
+    "kind": "boss",
+    "name": "母树王座",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 1
+        },
+        {
+          "col": 9,
+          "row": 1
+        },
+        {
+          "col": 9,
+          "row": 5
+        },
+        {
+          "col": 19,
+          "row": 5
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 10
+        },
+        {
+          "col": 9,
+          "row": 10
+        },
+        {
+          "col": 9,
+          "row": 5
+        },
+        {
+          "col": 19,
+          "row": 5
+        }
+      ],
+      [
+        {
+          "col": 15,
+          "row": 11
+        },
+        {
+          "col": 15,
+          "row": 5
+        },
+        {
+          "col": 19,
+          "row": 5
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 4,
+        "row": 5
+      },
+      {
+        "col": 13,
+        "row": 2
+      },
+      {
+        "col": 12,
+        "row": 8
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 8,
+        "row": 1,
+        "kind": "mire"
+      },
+      {
+        "col": 12,
+        "row": 5,
+        "kind": "mire"
+      },
+      {
+        "col": 10,
+        "row": 4,
+        "kind": "highground"
+      },
+      {
+        "col": 14,
+        "row": 6,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 7,
+        "row": 2,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a4_elite",
+    "act": 4,
+    "kind": "fixed",
+    "name": "余烬长廊",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 1
+        },
+        {
+          "col": 17,
+          "row": 1
+        },
+        {
+          "col": 17,
+          "row": 4
+        },
+        {
+          "col": 2,
+          "row": 4
+        },
+        {
+          "col": 2,
+          "row": 7
+        },
+        {
+          "col": 17,
+          "row": 7
+        },
+        {
+          "col": 17,
+          "row": 10
+        },
+        {
+          "col": 0,
+          "row": 10
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 9,
+        "row": 2
+      },
+      {
+        "col": 9,
+        "row": 9
+      },
+      {
+        "col": 19,
+        "row": 6
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 11,
+        "row": 4,
+        "kind": "mire"
+      },
+      {
+        "col": 15,
+        "row": 7,
+        "kind": "mire"
+      },
+      {
+        "col": 4,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 15,
+        "row": 2,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 15,
+        "row": 8,
+        "kind": "highground"
+      }
+    ]
+  },
+  {
+    "id": "a4_boss",
+    "act": 4,
+    "kind": "fixed",
+    "name": "熄灯圣殿",
+    "paths": [
+      [
+        {
+          "col": 0,
+          "row": 0
+        },
+        {
+          "col": 9,
+          "row": 0
+        },
+        {
+          "col": 9,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 19,
+          "row": 11
+        },
+        {
+          "col": 9,
+          "row": 11
+        },
+        {
+          "col": 9,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 19,
+          "row": 0
+        },
+        {
+          "col": 19,
+          "row": 6
+        },
+        {
+          "col": 9,
+          "row": 6
+        }
+      ],
+      [
+        {
+          "col": 0,
+          "row": 11
+        },
+        {
+          "col": 0,
+          "row": 6
+        },
+        {
+          "col": 9,
+          "row": 6
+        }
+      ]
+    ],
+    "blocked": [
+      {
+        "col": 4,
+        "row": 3
+      },
+      {
+        "col": 14,
+        "row": 3
+      },
+      {
+        "col": 4,
+        "row": 9
+      },
+      {
+        "col": 14,
+        "row": 9
+      }
+    ],
+    "specialTiles": [
+      {
+        "col": 5,
+        "row": 0,
+        "kind": "mire"
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "kind": "mire"
+      },
+      {
+        "col": 8,
+        "row": 5,
+        "kind": "highground"
+      },
+      {
+        "col": 10,
+        "row": 7,
+        "kind": "brazier_slot"
+      },
+      {
+        "col": 1,
+        "row": 7,
+        "kind": "highground"
+      }
+    ]
+  }
+]

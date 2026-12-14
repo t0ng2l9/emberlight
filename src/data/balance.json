@@ -1,0 +1,205 @@
+{
+  "tickMs": 50,
+  "battle": {
+    "energyCap": 10,
+    "startEnergy": 6,
+    "energyRegenTicks": 50,
+    "buildPhaseEnergyGain": 5,
+    "handSize": 5,
+    "maxHand": 8,
+    "waveDrawTicks": 0,
+    "waveDeployCostAdd": 1,
+    "targetingTimeScale": 0.25,
+    "startSupplies": 35,
+    "waveClearSuppliesBase": 14,
+    "waveClearSuppliesPerWave": 4,
+    "boostLimit": 3,
+    "sellRefundRate": 0.5,
+    "sellEnergyRefund": 1,
+    "minCooldownTicks": 4,
+    "levelDamageMulPerLevel": 0.4,
+    "levelRangeAddPerLevel": 0.25,
+    "maxCharge": 10,
+    "chargeSpellDamagePerCharge": 0.04,
+    "maxConsumables": 3,
+    "barricadeAttackIntervalTicks": 20,
+    "pierceHalfWidth": 0.5
+  },
+  "status": {
+    "burn": {
+      "damagePerStack": 2,
+      "intervalTicks": 20,
+      "durationTicks": 60,
+      "maxStacks": 5,
+      "combustDamage": 18,
+      "combustRadius": 1.4
+    },
+    "shock": {
+      "damageTakenMul": 1.25,
+      "durationTicks": 40
+    },
+    "hex": {
+      "flatPerStack": 1,
+      "maxStacks": 15,
+      "decayTicks": 60
+    },
+    "root": {
+      "bossDurationMul": 0.5
+    },
+    "thermalShockMul": 2.0
+  },
+  "waveGen": {
+    "waveBudgetBase": 0.72,
+    "waveBudgetStep": 0.23,
+    "maxGroups": 3,
+    "maxGroupCount": 30,
+    "groupDelayTicks": 70,
+    "intervalJitter": 0.2,
+    "minIntervalTicks": 6,
+    "hpFloorGrowth": 0.085,
+    "hpWaveGrowth": 0.075,
+    "eliteHpMul": 2.65,
+    "eliteDelayTicks": 40,
+    "bossEscortBudgetMul": 0.5,
+    "bossEscortDelayTicks": 100,
+    "wavesByNode": {
+      "battle": 3,
+      "elite": 4,
+      "boss": 6
+    },
+    "budgetMulByNode": {
+      "battle": 1.05,
+      "elite": 1.38,
+      "boss": 1.2
+    }
+  },
+  "run": {
+    "startEmbers": 99,
+    "floorsPerAct": 7,
+    "mapColumns": 7,
+    "mapWalks": 6,
+    "treasureFloor": 2,
+    "restFloor": 5,
+    "nodeWeights": {
+      "battle": 45,
+      "event": 22,
+      "elite": 12,
+      "rest": 11,
+      "shop": 10
+    },
+    "eliteMinFloor": 2,
+    "restMinFloor": 3,
+    "restMaxFloor": 3,
+    "shopMinFloor": 1,
+    "restHealPct": 0.3,
+    "actTransitionHealPct": 0.75,
+    "cardRewardChoices": 3,
+    "rarityWeights": {
+      "battle": {
+        "common": 60,
+        "uncommon": 33,
+        "rare": 7
+      },
+      "elite": {
+        "common": 50,
+        "uncommon": 38,
+        "rare": 12
+      }
+    },
+    "treasureWeights": {
+      "common": 50,
+      "uncommon": 33,
+      "rare": 17
+    },
+    "emberReward": {
+      "battle": [
+        22,
+        28
+      ],
+      "elite": [
+        42,
+        54
+      ],
+      "boss": [
+        95,
+        115
+      ]
+    },
+    "consumableDropChance": {
+      "battle": 0.4,
+      "elite": 0.6,
+      "boss": 1
+    },
+    "shop": {
+      "keeperCards": 3,
+      "neutralCards": 2,
+      "relicCount": 3,
+      "consumableCount": 3,
+      "saleDiscount": 0.5,
+      "cardPrice": {
+        "common": [
+          45,
+          55
+        ],
+        "uncommon": [
+          70,
+          80
+        ],
+        "rare": [
+          140,
+          160
+        ]
+      },
+      "relicPrice": {
+        "common": [
+          140,
+          160
+        ],
+        "uncommon": [
+          230,
+          260
+        ],
+        "rare": [
+          280,
+          320
+        ],
+        "shop": [
+          180,
+          200
+        ]
+      },
+      "consumablePrice": [
+        40,
+        60
+      ],
+      "removeBase": 75,
+      "removeStep": 25
+    }
+  },
+  "score": {
+    "floor": 8,
+    "elite": 22,
+    "boss": 85,
+    "win": 210,
+    "act4Win": 420,
+    "ascensionBonusPerLevel": 0.05
+  },
+  "progression": {
+    "accountXpBase": 80,
+    "accountXpStep": 15,
+    "accountMaxLevel": 20,
+    "masteryThresholds": [
+      0,
+      100,
+      220,
+      360,
+      520,
+      700,
+      900,
+      1120,
+      1360,
+      1620
+    ],
+    "historyLimit": 50
+  }
+}

@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "wisp",
+    "name": "雾灵",
+    "act": 1,
+    "role": "normal",
+    "hp": 20,
+    "speed": 1.2,
+    "armor": 0,
+    "supplies": 2,
+    "coreDamage": 2,
+    "attack": 6,
+    "cost": 1,
+    "spawnIntervalTicks": 20,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_wisp",
+    "color": "silver",
+    "shape": "blob"
+  },
+  {
+    "id": "crawler",
+    "name": "爬行者",
+    "act": 1,
+    "role": "normal",
+    "hp": 48,
+    "speed": 0.8,
+    "armor": 2,
+    "supplies": 3,
+    "coreDamage": 2,
+    "attack": 10,
+    "cost": 2,
+    "spawnIntervalTicks": 28,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_crawler",
+    "color": "slate",
+    "shape": "quad"
+  },
+  {
+    "id": "runner",
+    "name": "疾行狼",
+    "act": 1,
+    "role": "normal",
+    "hp": 30,
+    "speed": 2,
+    "armor": 0,
+    "supplies": 3,
+    "coreDamage": 1,
+    "attack": 8,
+    "cost": 2,
+    "spawnIntervalTicks": 18,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "fogStalker",
+        "darkSpeedMul": 1.28,
+        "darkShieldPer40": 6,
+        "litSpeedMul": 0.75,
+        "litVulnerableMul": 1.3
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_runner",
+    "color": "orange",
+    "shape": "wolf"
+  },
+  {
+    "id": "fog_bat",
+    "name": "雾蝠",
+    "act": 1,
+    "role": "normal",
+    "hp": 24,
+    "speed": 1.6,
+    "armor": 0,
+    "supplies": 3,
+    "coreDamage": 1,
+    "attack": 0,
+    "cost": 2,
+    "spawnIntervalTicks": 20,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "flying"
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_fog_bat",
+    "color": "purple",
+    "shape": "wing"
+  },
+  {
+    "id": "mire_slime",
+    "name": "泥沼怪",
+    "act": 1,
+    "role": "normal",
+    "hp": 65,
+    "speed": 0.7,
+    "armor": 0,
+    "supplies": 4,
+    "coreDamage": 1,
+    "attack": 10,
+    "cost": 3,
+    "spawnIntervalTicks": 34,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "onDeathSpawn",
+        "enemy": "wisp",
+        "count": 2
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_mire_slime",
+    "color": "green",
+    "shape": "blob"
+  },
+  {
+    "id": "barnacle_hulk",
+    "name": "藤壶巨怪",
+    "act": 1,
+    "role": "elite",
+    "hp": 220,
+    "speed": 0.5,
+    "armor": 6,
+    "supplies": 14,
+    "coreDamage": 3,
+    "attack": 25,
+    "cost": 10,
+    "spawnIntervalTicks": 40,
+    "slowResist": 0.3,
+    "spellResistMul": 1,
+    "elementResist": {
+      "lightning": 1.25
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "shieldAura",
+        "amount": 25,
+        "radius": 2,
+        "everyTicks": 120,
+        "includeSelf": true
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_barnacle_hulk",
+    "color": "teal",
+    "shape": "shell"
+  },
+  {
+    "id": "tide_weaver",
+    "name": "潮汐织者",
+    "act": 1,
+    "role": "elite",
+    "hp": 170,
+    "speed": 0.7,
+    "armor": 1,
+    "supplies": 14,
+    "coreDamage": 3,
+    "attack": 15,
+    "cost": 10,
+    "spawnIntervalTicks": 40,
+    "slowResist": 0,
+    "spellResistMul": 0.8,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "healAura",
+        "pct": 0.08,
+        "radius": 2.2,
+        "everyTicks": 100
+      },
+      {
+        "kind": "summon",
+        "enemy": "wisp",
+        "count": 2,
+        "everyTicks": 140
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_tide_weaver",
+    "color": "blue",
+    "shape": "tall"
+  },
+  {
+    "id": "fog_leviathan",
+    "name": "雾鲸",
+    "act": 1,
+    "role": "boss",
+    "hp": 950,
+    "speed": 0.35,
+    "armor": 4,
+    "supplies": 50,
+    "coreDamage": 10,
+    "attack": 50,
+    "cost": 30,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.5,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "summon",
+        "enemy": "wisp",
+        "count": 2,
+        "everyTicks": 160
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.5,
+            "speedMul": 1.25,
+            "summonNow": {
+              "enemy": "fog_bat",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "shieldAura",
+                "amount": 40,
+                "radius": 2.5,
+                "everyTicks": 160,
+                "includeSelf": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_fog_leviathan",
+    "color": "navy",
+    "shape": "boss"
+  },
+  {
+    "id": "drowned_captain",
+    "name": "溺亡船长",
+    "act": 1,
+    "role": "boss",
+    "hp": 850,
+    "speed": 0.45,
+    "armor": 3,
+    "supplies": 50,
+    "coreDamage": 10,
+    "attack": 45,
+    "cost": 30,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.5,
+    "spellResistMul": 0.9,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "disableTowers",
+        "everyTicks": 160,
+        "count": 1,
+        "durationTicks": 60,
+        "selection": "nearest"
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.5,
+            "speedMul": 1.2,
+            "summonNow": {
+              "enemy": "crawler",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "disableTowers",
+                "everyTicks": 140,
+                "count": 2,
+                "durationTicks": 60,
+                "selection": "random"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_drowned_captain",
+    "color": "teal",
+    "shape": "boss"
+  },
+  {
+    "id": "frostborn",
+    "name": "寒霜卫",
+    "act": 2,
+    "role": "normal",
+    "hp": 85,
+    "speed": 0.95,
+    "armor": 2,
+    "supplies": 4,
+    "coreDamage": 1,
+    "attack": 12,
+    "cost": 3,
+    "spawnIntervalTicks": 26,
+    "slowResist": 1,
+    "spellResistMul": 1,
+    "elementResist": {
+      "frost": 0.6,
+      "fire": 1.25
+    },
+    "statusImmune": [
+      "chill"
+    ],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_frostborn",
+    "color": "cyan",
+    "shape": "quad"
+  },
+  {
+    "id": "shellback",
+    "name": "甲壳兽",
+    "act": 2,
+    "role": "normal",
+    "hp": 140,
+    "baseShieldPct": 0.35,
+    "speed": 0.55,
+    "armor": 6,
+    "supplies": 6,
+    "coreDamage": 2,
+    "attack": 18,
+    "cost": 4,
+    "spawnIntervalTicks": 42,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {
+      "lightning": 1.25
+    },
+    "statusImmune": [],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_shellback",
+    "color": "teal",
+    "shape": "shell"
+  },
+  {
+    "id": "ice_hare",
+    "name": "冰原兔",
+    "act": 2,
+    "role": "normal",
+    "hp": 42,
+    "speed": 2.3,
+    "armor": 0,
+    "supplies": 4,
+    "coreDamage": 1,
+    "attack": 8,
+    "cost": 3,
+    "spawnIntervalTicks": 16,
+    "slowResist": 0.5,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_ice_hare",
+    "color": "white",
+    "shape": "wolf"
+  },
+  {
+    "id": "glacier_gull",
+    "name": "冰鸥",
+    "act": 2,
+    "role": "normal",
+    "hp": 52,
+    "speed": 1.7,
+    "armor": 1,
+    "supplies": 4,
+    "coreDamage": 1,
+    "attack": 0,
+    "cost": 3,
+    "spawnIntervalTicks": 22,
+    "slowResist": 1,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [
+      "chill"
+    ],
+    "abilities": [
+      {
+        "kind": "flying"
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_glacier_gull",
+    "color": "sky",
+    "shape": "wing"
+  },
+  {
+    "id": "hoarfrost_mage",
+    "name": "霜冻法师",
+    "act": 2,
+    "role": "normal",
+    "hp": 75,
+    "speed": 0.85,
+    "armor": 0,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 10,
+    "cost": 4,
+    "spawnIntervalTicks": 38,
+    "slowResist": 0.5,
+    "spellResistMul": 0.8,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "disableTowers",
+        "everyTicks": 180,
+        "count": 1,
+        "durationTicks": 50,
+        "selection": "nearest"
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_hoarfrost_mage",
+    "color": "blue",
+    "shape": "tall"
+  },
+  {
+    "id": "frost_colossus",
+    "name": "寒冰巨像",
+    "act": 2,
+    "role": "elite",
+    "hp": 340,
+    "speed": 0.45,
+    "armor": 7,
+    "supplies": 18,
+    "coreDamage": 3,
+    "attack": 35,
+    "cost": 12,
+    "spawnIntervalTicks": 40,
+    "slowResist": 1,
+    "spellResistMul": 1,
+    "elementResist": {
+      "frost": 0.6,
+      "fire": 1.25
+    },
+    "statusImmune": [
+      "chill"
+    ],
+    "abilities": [
+      {
+        "kind": "phaseImmune",
+        "element": "fire",
+        "everyTicks": 200,
+        "durationTicks": 80
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_frost_colossus",
+    "color": "cyan",
+    "shape": "shell"
+  },
+  {
+    "id": "blizzard_wraith",
+    "name": "暴雪幽灵",
+    "act": 2,
+    "role": "elite",
+    "hp": 240,
+    "speed": 1.1,
+    "armor": 0,
+    "supplies": 18,
+    "coreDamage": 3,
+    "attack": 0,
+    "cost": 12,
+    "spawnIntervalTicks": 40,
+    "slowResist": 1,
+    "spellResistMul": 0.7,
+    "elementResist": {},
+    "statusImmune": [
+      "chill"
+    ],
+    "abilities": [
+      {
+        "kind": "flying"
+      },
+      {
+        "kind": "blink",
+        "everyTicks": 140,
+        "distance": 1.6
+      },
+      {
+        "kind": "shieldAura",
+        "amount": 30,
+        "radius": 2,
+        "everyTicks": 120,
+        "includeSelf": true
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_blizzard_wraith",
+    "color": "white",
+    "shape": "wing"
+  },
+  {
+    "id": "glacier_wyrm",
+    "name": "冰川巨龙",
+    "act": 2,
+    "role": "boss",
+    "hp": 1850,
+    "speed": 0.4,
+    "armor": 5,
+    "supplies": 70,
+    "coreDamage": 12,
+    "attack": 65,
+    "cost": 40,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.7,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "burrow",
+        "everyTicks": 200,
+        "durationTicks": 60
+      },
+      {
+        "kind": "phaseImmune",
+        "element": "frost",
+        "everyTicks": 180,
+        "durationTicks": 60
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.5,
+            "speedMul": 1.3,
+            "summonNow": {
+              "enemy": "glacier_gull",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "summon",
+                "enemy": "ice_hare",
+                "count": 3,
+                "everyTicks": 160
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_glacier_wyrm",
+    "color": "sky",
+    "shape": "boss"
+  },
+  {
+    "id": "winter_sovereign",
+    "name": "凛冬君主",
+    "act": 2,
+    "role": "boss",
+    "hp": 1650,
+    "speed": 0.42,
+    "armor": 4,
+    "supplies": 70,
+    "coreDamage": 12,
+    "attack": 55,
+    "cost": 40,
+    "spawnIntervalTicks": 0,
+    "slowResist": 1,
+    "spellResistMul": 0.8,
+    "elementResist": {
+      "frost": 0.6,
+      "fire": 1.25
+    },
+    "statusImmune": [
+      "chill"
+    ],
+    "abilities": [
+      {
+        "kind": "disableTowers",
+        "everyTicks": 150,
+        "count": 2,
+        "durationTicks": 60,
+        "selection": "nearest"
+      },
+      {
+        "kind": "shieldAura",
+        "amount": 50,
+        "radius": 3,
+        "everyTicks": 140,
+        "includeSelf": true
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.5,
+            "speedMul": 1.2,
+            "spellResistMul": 0.7,
+            "summonNow": {
+              "enemy": "frostborn",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "summon",
+                "enemy": "hoarfrost_mage",
+                "count": 2,
+                "everyTicks": 200
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_winter_sovereign",
+    "color": "cyan",
+    "shape": "boss"
+  },
+  {
+    "id": "splitter",
+    "name": "裂生者",
+    "act": 3,
+    "role": "normal",
+    "hp": 95,
+    "speed": 0.9,
+    "armor": 0,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 14,
+    "cost": 4,
+    "spawnIntervalTicks": 30,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "onDeathSpawn",
+        "enemy": "wisp",
+        "count": 2
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_splitter",
+    "color": "purple",
+    "shape": "blob"
+  },
+  {
+    "id": "spore_walker",
+    "name": "孢子行者",
+    "act": 3,
+    "role": "normal",
+    "hp": 110,
+    "speed": 0.85,
+    "armor": 1,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 14,
+    "cost": 4,
+    "spawnIntervalTicks": 30,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {
+      "fire": 1.3,
+      "physical": 0.85
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "sporeCloud",
+        "radius": 1.8,
+        "cooldownMul": 1.35,
+        "durationTicks": 80
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_spore_walker",
+    "color": "lime",
+    "shape": "tall"
+  },
+  {
+    "id": "burrow_worm",
+    "name": "钻地虫",
+    "act": 3,
+    "role": "normal",
+    "hp": 90,
+    "speed": 1.1,
+    "armor": 2,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 16,
+    "cost": 4,
+    "spawnIntervalTicks": 28,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "burrow",
+        "everyTicks": 140,
+        "durationTicks": 50
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_burrow_worm",
+    "color": "orange",
+    "shape": "quad"
+  },
+  {
+    "id": "thorn_stalker",
+    "name": "荆棘潜行",
+    "act": 3,
+    "role": "normal",
+    "hp": 120,
+    "speed": 1.2,
+    "armor": 2,
+    "supplies": 6,
+    "coreDamage": 2,
+    "attack": 18,
+    "cost": 5,
+    "spawnIntervalTicks": 32,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "blink",
+        "everyTicks": 160,
+        "distance": 1.5
+      },
+      {
+        "kind": "regen",
+        "pct": 0.03,
+        "everyTicks": 40
+      },
+      {
+        "kind": "fogStalker",
+        "darkSpeedMul": 1.25,
+        "darkShieldPer40": 14,
+        "litSpeedMul": 0.78,
+        "litVulnerableMul": 1.3
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_thorn_stalker",
+    "color": "green",
+    "shape": "wolf"
+  },
+  {
+    "id": "rot_moth",
+    "name": "腐翼蛾",
+    "act": 3,
+    "role": "normal",
+    "hp": 80,
+    "speed": 1.5,
+    "armor": 1,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 0,
+    "cost": 4,
+    "spawnIntervalTicks": 24,
+    "slowResist": 0,
+    "spellResistMul": 0.6,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "flying"
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_rot_moth",
+    "color": "purple",
+    "shape": "wing"
+  },
+  {
+    "id": "elder_treant",
+    "name": "古树守卫",
+    "act": 3,
+    "role": "elite",
+    "hp": 480,
+    "speed": 0.45,
+    "armor": 6,
+    "supplies": 22,
+    "coreDamage": 4,
+    "attack": 40,
+    "cost": 14,
+    "spawnIntervalTicks": 40,
+    "slowResist": 0.4,
+    "spellResistMul": 1,
+    "elementResist": {
+      "fire": 1.3,
+      "physical": 0.85
+    },
+    "statusImmune": [
+      "root"
+    ],
+    "abilities": [
+      {
+        "kind": "regen",
+        "pct": 0.04,
+        "everyTicks": 40
+      },
+      {
+        "kind": "healAura",
+        "pct": 0.08,
+        "radius": 2.5,
+        "everyTicks": 120
+      },
+      {
+        "kind": "enrage",
+        "thresholdPct": 0.4,
+        "speedMul": 1.5
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_elder_treant",
+    "color": "green",
+    "shape": "tall"
+  },
+  {
+    "id": "blight_hydra",
+    "name": "疫病九头",
+    "act": 3,
+    "role": "elite",
+    "hp": 420,
+    "speed": 0.65,
+    "armor": 3,
+    "supplies": 22,
+    "coreDamage": 4,
+    "attack": 30,
+    "cost": 14,
+    "spawnIntervalTicks": 40,
+    "slowResist": 0.2,
+    "spellResistMul": 0.85,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "splitAtHp",
+        "thresholdPct": 0.5,
+        "enemy": "splitter",
+        "count": 2
+      },
+      {
+        "kind": "sporeCloud",
+        "radius": 2,
+        "cooldownMul": 1.4,
+        "durationTicks": 100
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_blight_hydra",
+    "color": "purple",
+    "shape": "boss"
+  },
+  {
+    "id": "rot_monarch",
+    "name": "腐殖之王",
+    "act": 3,
+    "role": "boss",
+    "hp": 3000,
+    "speed": 0.38,
+    "armor": 5,
+    "supplies": 90,
+    "coreDamage": 15,
+    "attack": 75,
+    "cost": 50,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.5,
+    "spellResistMul": 0.9,
+    "elementResist": {
+      "fire": 1.3,
+      "physical": 0.85
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "sporeCloud",
+        "radius": 2.5,
+        "cooldownMul": 1.4,
+        "durationTicks": 100
+      },
+      {
+        "kind": "summon",
+        "enemy": "spore_walker",
+        "count": 2,
+        "everyTicks": 160
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.6,
+            "speedMul": 1.2,
+            "summonNow": {
+              "enemy": "rot_moth",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "regen",
+                "pct": 0.02,
+                "everyTicks": 40
+              }
+            ]
+          },
+          {
+            "atHpPct": 0.3,
+            "speedMul": 1.4,
+            "summonNow": {
+              "enemy": "splitter",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "disableTowers",
+                "everyTicks": 160,
+                "count": 2,
+                "durationTicks": 60,
+                "selection": "random"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_rot_monarch",
+    "color": "green",
+    "shape": "boss"
+  },
+  {
+    "id": "mycelium_heart",
+    "name": "菌丝母体",
+    "act": 3,
+    "role": "boss",
+    "hp": 2700,
+    "speed": 0.35,
+    "armor": 4,
+    "supplies": 90,
+    "coreDamage": 15,
+    "attack": 65,
+    "cost": 50,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.5,
+    "spellResistMul": 0.85,
+    "elementResist": {},
+    "statusImmune": [
+      "root"
+    ],
+    "abilities": [
+      {
+        "kind": "regen",
+        "pct": 0.025,
+        "everyTicks": 40
+      },
+      {
+        "kind": "disableTowers",
+        "everyTicks": 160,
+        "count": 1,
+        "durationTicks": 60,
+        "selection": "random"
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.5,
+            "speedMul": 1.25,
+            "summonNow": {
+              "enemy": "burrow_worm",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "splitAtHp",
+                "thresholdPct": 0.25,
+                "enemy": "splitter",
+                "count": 3
+              },
+              {
+                "kind": "healAura",
+                "pct": 0.06,
+                "radius": 3,
+                "everyTicks": 120
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_mycelium_heart",
+    "color": "purple",
+    "shape": "boss"
+  },
+  {
+    "id": "ember_spark",
+    "name": "烬火小鬼",
+    "act": 4,
+    "role": "minion",
+    "hp": 55,
+    "speed": 1.9,
+    "armor": 0,
+    "supplies": 3,
+    "coreDamage": 1,
+    "attack": 10,
+    "cost": 2,
+    "spawnIntervalTicks": 16,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {
+      "fire": 0.5,
+      "frost": 1.3
+    },
+    "statusImmune": [
+      "burn"
+    ],
+    "abilities": [],
+    "size": 16,
+    "spriteKey": "enemy_ember_spark",
+    "color": "orange",
+    "shape": "blob"
+  },
+  {
+    "id": "ash_hound",
+    "name": "灰烬猎犬",
+    "act": 4,
+    "role": "minion",
+    "hp": 110,
+    "baseShieldPct": 0.25,
+    "speed": 1.4,
+    "armor": 4,
+    "supplies": 4,
+    "coreDamage": 1,
+    "attack": 18,
+    "cost": 4,
+    "spawnIntervalTicks": 22,
+    "slowResist": 0.3,
+    "spellResistMul": 1,
+    "elementResist": {
+      "fire": 0.6,
+      "frost": 1.3
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "chargeRam",
+        "speedMul": 1.22,
+        "barricadeDmgMul": 2.5,
+        "interruptStunTicks": 30,
+        "interruptVulnMul": 1.35
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_ash_hound",
+    "color": "red",
+    "shape": "wolf"
+  },
+  {
+    "id": "ember_guardian",
+    "name": "余烬守卫",
+    "act": 4,
+    "role": "elite",
+    "hp": 780,
+    "speed": 0.5,
+    "armor": 8,
+    "supplies": 30,
+    "coreDamage": 5,
+    "attack": 55,
+    "cost": 20,
+    "spawnIntervalTicks": 40,
+    "slowResist": 0.5,
+    "spellResistMul": 0.8,
+    "elementResist": {
+      "fire": 0.6,
+      "frost": 1.3
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "shieldAura",
+        "amount": 60,
+        "radius": 2.5,
+        "everyTicks": 120,
+        "includeSelf": true
+      },
+      {
+        "kind": "phaseImmune",
+        "element": "physical",
+        "everyTicks": 180,
+        "durationTicks": 60
+      },
+      {
+        "kind": "enrage",
+        "thresholdPct": 0.35,
+        "speedMul": 1.5
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_ember_guardian",
+    "color": "orange",
+    "shape": "boss"
+  },
+  {
+    "id": "extinguisher",
+    "name": "熄灯者",
+    "act": 4,
+    "role": "boss",
+    "hp": 4600,
+    "speed": 0.34,
+    "armor": 6,
+    "supplies": 120,
+    "coreDamage": 20,
+    "attack": 95,
+    "cost": 60,
+    "spawnIntervalTicks": 0,
+    "slowResist": 0.6,
+    "spellResistMul": 0.85,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "shieldAura",
+        "amount": 80,
+        "radius": 3,
+        "everyTicks": 160,
+        "includeSelf": true
+      },
+      {
+        "kind": "summon",
+        "enemy": "ember_spark",
+        "count": 3,
+        "everyTicks": 150
+      },
+      {
+        "kind": "bossPhases",
+        "phases": [
+          {
+            "atHpPct": 0.7,
+            "speedMul": 1.15,
+            "summonNow": {
+              "enemy": "ash_hound",
+              "count": 4
+            },
+            "addAbilities": [
+              {
+                "kind": "disableTowers",
+                "everyTicks": 150,
+                "count": 2,
+                "durationTicks": 60,
+                "selection": "nearest"
+              }
+            ]
+          },
+          {
+            "atHpPct": 0.35,
+            "speedMul": 1.35,
+            "spellResistMul": 0.7,
+            "summonNow": {
+              "enemy": "ember_spark",
+              "count": 6
+            },
+            "addAbilities": [
+              {
+                "kind": "phaseImmune",
+                "element": "fire",
+                "everyTicks": 180,
+                "durationTicks": 60
+              },
+              {
+                "kind": "summon",
+                "enemy": "ash_hound",
+                "count": 2,
+                "everyTicks": 180
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "size": 32,
+    "spriteKey": "enemy_extinguisher",
+    "color": "red",
+    "shape": "boss"
+  },
+  {
+    "id": "prism_jelly",
+    "name": "棱镜水母",
+    "act": 1,
+    "role": "normal",
+    "hp": 48,
+    "speed": 0.95,
+    "armor": 0,
+    "supplies": 5,
+    "coreDamage": 1,
+    "attack": 9,
+    "cost": 3,
+    "spawnIntervalTicks": 26,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "hitShield",
+        "hits": 4,
+        "damageMul": 0.2
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_prism_jelly",
+    "color": "sky",
+    "shape": "blob"
+  },
+  {
+    "id": "tide_shieldcrab",
+    "name": "潮汐盾蟹",
+    "act": 1,
+    "role": "normal",
+    "hp": 96,
+    "baseShieldPct": 0.45,
+    "speed": 0.65,
+    "armor": 6,
+    "supplies": 6,
+    "coreDamage": 2,
+    "attack": 16,
+    "cost": 4,
+    "spawnIntervalTicks": 38,
+    "slowResist": 0,
+    "spellResistMul": 1,
+    "elementResist": {
+      "frost": 1.15
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "chargeRam",
+        "speedMul": 1.25,
+        "barricadeDmgMul": 2.5,
+        "interruptStunTicks": 30,
+        "interruptVulnMul": 1.35
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_tide_shieldcrab",
+    "color": "cyan",
+    "shape": "shell"
+  },
+  {
+    "id": "eclipse_priest",
+    "name": "熄光祭司",
+    "act": 4,
+    "role": "normal",
+    "hp": 155,
+    "speed": 0.72,
+    "armor": 2,
+    "supplies": 8,
+    "coreDamage": 2,
+    "attack": 14,
+    "cost": 6,
+    "spawnIntervalTicks": 46,
+    "slowResist": 0.2,
+    "spellResistMul": 0.9,
+    "elementResist": {
+      "lightning": 1.25
+    },
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "backlineAnchor",
+        "buffRadius": 3,
+        "everyTicks": 110,
+        "shieldPct": 0.22,
+        "healPct": 0.08,
+        "channelTicks": 50
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_eclipse_priest",
+    "color": "purple",
+    "shape": "tall"
+  },
+  {
+    "id": "prism_sentinel",
+    "name": "余烬棱镜核",
+    "act": 4,
+    "role": "normal",
+    "hp": 195,
+    "baseShieldPct": 0.35,
+    "speed": 0.78,
+    "armor": 5,
+    "supplies": 9,
+    "coreDamage": 2,
+    "attack": 24,
+    "cost": 7,
+    "spawnIntervalTicks": 44,
+    "slowResist": 0.25,
+    "spellResistMul": 1,
+    "elementResist": {},
+    "statusImmune": [],
+    "abilities": [
+      {
+        "kind": "hitShield",
+        "hits": 6,
+        "damageMul": 0.2
+      },
+      {
+        "kind": "chargeRam",
+        "speedMul": 1.2,
+        "barricadeDmgMul": 2.5,
+        "interruptStunTicks": 30,
+        "interruptVulnMul": 1.35
+      }
+    ],
+    "size": 16,
+    "spriteKey": "enemy_prism_sentinel",
+    "color": "orange",
+    "shape": "quad"
+  }
+]

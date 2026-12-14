@@ -1,0 +1,189 @@
+[
+  {
+    "id": "lamplighter",
+    "name": "伊芙",
+    "title": "灯匠",
+    "description": "以精巧塔防与升级折扣构筑坚固防线。",
+    "coreHp": 42,
+    "starterDeck": [
+      {
+        "card": "arrow_tower",
+        "count": 2
+      },
+      {
+        "card": "repeater_tower",
+        "count": 1
+      },
+      {
+        "card": "frost_totem",
+        "count": 1
+      },
+      {
+        "card": "flame_brazier",
+        "count": 1
+      },
+      {
+        "card": "fireball",
+        "count": 2
+      },
+      {
+        "card": "sharpen",
+        "count": 1
+      },
+      {
+        "card": "quick_draw",
+        "count": 1
+      },
+      {
+        "card": "field_repair",
+        "count": 1
+      }
+    ],
+    "starterRelic": "oil_flask",
+    "altStarterRelic": "master_wrench",
+    "showCharge": false,
+    "color": "yellow",
+    "portraitFrame": 0,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "stormcaller",
+    "name": "卡伦",
+    "title": "风暴术士",
+    "description": "积蓄充能释放毁灭性的连锁风暴法术。",
+    "coreHp": 52,
+    "starterDeck": [
+      {
+        "card": "arrow_tower",
+        "count": 1
+      },
+      {
+        "card": "tesla_coil",
+        "count": 2
+      },
+      {
+        "card": "arc_pylon_card",
+        "count": 1
+      },
+      {
+        "card": "spark_bolt",
+        "count": 2
+      },
+      {
+        "card": "charge_cell",
+        "count": 2
+      },
+      {
+        "card": "chain_lightning",
+        "count": 1
+      },
+      {
+        "card": "quick_draw",
+        "count": 1
+      }
+    ],
+    "starterRelic": "copper_rod",
+    "altStarterRelic": "arc_capacitor",
+    "showCharge": true,
+    "color": "sky",
+    "portraitFrame": 1,
+    "unlock": {
+      "type": "bossClear",
+      "act": 1
+    }
+  },
+  {
+    "id": "mistweaver",
+    "name": "墨",
+    "title": "雾语者",
+    "description": "布设陷阱与咒印，令雾兽步履维艰。",
+    "coreHp": 56,
+    "starterDeck": [
+      {
+        "card": "arrow_tower",
+        "count": 1
+      },
+      {
+        "card": "hex_obelisk",
+        "count": 2
+      },
+      {
+        "card": "dusk_censer_card",
+        "count": 1
+      },
+      {
+        "card": "spike_trap",
+        "count": 2
+      },
+      {
+        "card": "hex_bolt",
+        "count": 2
+      },
+      {
+        "card": "frost_mine",
+        "count": 1
+      },
+      {
+        "card": "quick_draw",
+        "count": 1
+      }
+    ],
+    "starterRelic": "fog_bell",
+    "altStarterRelic": "curse_idol",
+    "showCharge": false,
+    "color": "purple",
+    "portraitFrame": 2,
+    "unlock": {
+      "type": "account",
+      "level": 3
+    }
+  },
+  {
+    "id": "ironwarden",
+    "name": "格蕾塔",
+    "title": "铁卫",
+    "description": "修筑钢铁壁垒、积攒物资与护盾反击。",
+    "coreHp": 42,
+    "starterDeck": [
+      {
+        "card": "arrow_tower",
+        "count": 1
+      },
+      {
+        "card": "ballista_tower",
+        "count": 2
+      },
+      {
+        "card": "bastion_turret_card",
+        "count": 1
+      },
+      {
+        "card": "wood_barricade",
+        "count": 2
+      },
+      {
+        "card": "brace_shield",
+        "count": 2
+      },
+      {
+        "card": "gold_rush",
+        "count": 1
+      },
+      {
+        "card": "sharpen",
+        "count": 1
+      }
+    ],
+    "starterRelic": "iron_buckler",
+    "altStarterRelic": "guild_ledger",
+    "showCharge": false,
+    "color": "orange",
+    "portraitFrame": 3,
+    "unlock": {
+      "type": "account",
+      "level": 5
+    }
+  }
+]

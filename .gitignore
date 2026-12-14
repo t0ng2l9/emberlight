@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-demo/
+artifacts/
+playwright-report/
+test-results/
+coverage/
+*.local
+.DS_Store
+Thumbs.db
+.wrangler/

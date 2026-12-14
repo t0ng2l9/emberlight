@@ -1,0 +1,3622 @@
+[
+  {
+    "id": "arrow_tower",
+    "name": "箭塔",
+    "type": "tower",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "arrow_tower"
+      }
+    ],
+    "description": "建造箭塔。快速单体物理攻击。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费建造箭塔。快速单体物理攻击。"
+    },
+    "iconFrame": 0,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "frost_totem",
+    "name": "霜冻图腾",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "frost_totem"
+      }
+    ],
+    "description": "建造霜冻图腾。周期冰冻范围敌人。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造霜冻图腾。周期冰冻范围敌人。"
+    },
+    "iconFrame": 1,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "flame_brazier",
+    "name": "焰火盆",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "flame_brazier"
+      }
+    ],
+    "description": "建造焰火盆。攻击叠加燃烧。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造焰火盆。攻击叠加燃烧。"
+    },
+    "iconFrame": 2,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "cannon_tower",
+    "name": "炮塔",
+    "type": "tower",
+    "cost": 4,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "cannon_tower"
+      }
+    ],
+    "description": "建造炮塔。缓慢范围物理轰击。",
+    "upgraded": {
+      "cost": 3,
+      "description": "耗3费建造炮塔。缓慢范围物理轰击。"
+    },
+    "iconFrame": 3,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "tesla_coil",
+    "name": "雷电塔",
+    "type": "tower",
+    "cost": 4,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "tesla_coil"
+      }
+    ],
+    "description": "建造雷电塔。闪电跳跃并感电。",
+    "upgraded": {
+      "cost": 3,
+      "description": "耗3费建造雷电塔。闪电跳跃并感电。"
+    },
+    "iconFrame": 4,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "ember_beacon",
+    "name": "余烬灯标",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "ember_beacon"
+      }
+    ],
+    "description": "建造灯标。周围塔增伤且击杀得物资。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造灯标。周围塔增伤且击杀得物资。"
+    },
+    "iconFrame": 5,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "fireball",
+    "name": "火球术",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "areaDamage",
+        "damage": 30,
+        "element": "fire",
+        "radius": 1.2
+      }
+    ],
+    "description": "对区域造成30点火焰伤害。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "areaDamage",
+          "damage": 42,
+          "element": "fire",
+          "radius": 1.5
+        }
+      ],
+      "description": "对更大区域造成42点火焰伤害。"
+    },
+    "iconFrame": 6,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "frost_nova",
+    "name": "霜冻新星",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "point",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "areaDamage",
+        "damage": 6,
+        "element": "frost",
+        "radius": 2,
+        "applyStatus": {
+          "type": "chill",
+          "slowPct": 0.5,
+          "durationTicks": 80
+        }
+      }
+    ],
+    "description": "区域6点冰伤并强力冰冻。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "areaDamage",
+          "damage": 12,
+          "element": "frost",
+          "radius": 2,
+          "applyStatus": {
+            "type": "chill",
+            "slowPct": 0.6,
+            "durationTicks": 100
+          }
+        }
+      ],
+      "description": "区域12点冰伤并强力冰冻5秒。"
+    },
+    "iconFrame": 7,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "chain_lightning",
+    "name": "连锁闪电",
+    "type": "spell",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "point",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "chainDamage",
+        "damage": 38,
+        "element": "lightning",
+        "chains": 5,
+        "falloff": 0.8,
+        "searchRadius": 1.5,
+        "applyStatus": {
+          "type": "shock",
+          "durationTicks": 40
+        }
+      }
+    ],
+    "description": "38点雷伤，跳跃5敌并感电。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "chainDamage",
+          "damage": 50,
+          "element": "lightning",
+          "chains": 6,
+          "falloff": 0.8,
+          "searchRadius": 1.5,
+          "applyStatus": {
+            "type": "shock",
+            "durationTicks": 40
+          }
+        }
+      ],
+      "description": "50点雷伤，跳跃6敌并感电。"
+    },
+    "iconFrame": 8,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "gold_rush",
+    "name": "物资补给",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "gainSupplies",
+        "amount": 18
+      }
+    ],
+    "description": "获得18点战场物资。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "gainSupplies",
+          "amount": 26
+        }
+      ],
+      "description": "获得26点战场物资。"
+    },
+    "iconFrame": 9,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "quick_draw",
+    "name": "速抽",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "drawCards",
+        "count": 2
+      }
+    ],
+    "description": "抽2张牌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "drawCards",
+          "count": 3
+        }
+      ],
+      "description": "抽3张牌。"
+    },
+    "iconFrame": 10,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "overclock",
+    "name": "超频",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "tempBuff",
+        "stat": "towerCooldownMul",
+        "value": 0.67,
+        "durationTicks": 120
+      }
+    ],
+    "description": "所有塔攻速+50%，持续6秒。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "tempBuff",
+          "stat": "towerCooldownMul",
+          "value": 0.67,
+          "durationTicks": 160
+        }
+      ],
+      "description": "所有塔攻速+50%，持续8秒。"
+    },
+    "iconFrame": 11,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "sharpen",
+    "name": "磨砺",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tower",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerDamageMul",
+        "mul": 1.25
+      }
+    ],
+    "description": "目标塔伤害+25%。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerDamageMul",
+          "mul": 1.4
+        }
+      ],
+      "description": "目标塔伤害+40%。"
+    },
+    "iconFrame": 12,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "thermal_core",
+    "name": "热能核心",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerOnHitStatus",
+        "status": {
+          "type": "burn",
+          "stacks": 1
+        }
+      }
+    ],
+    "description": "目标塔攻击附1层燃烧，满层自动爆燃。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerOnHitStatus",
+          "status": {
+            "type": "burn",
+            "stacks": 2
+          }
+        }
+      ],
+      "description": "目标塔攻击附2层燃烧，满层自动爆燃。"
+    },
+    "iconFrame": 13,
+    "unlock": {
+      "type": "account",
+      "level": 2
+    }
+  },
+  {
+    "id": "conductor",
+    "name": "导电线圈",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerOnHitStatus",
+        "status": {
+          "type": "shock",
+          "durationTicks": 40
+        }
+      }
+    ],
+    "description": "目标塔攻击附感电，受击弹跳电弧。",
+    "upgraded": {
+      "cost": 0,
+      "effects": [
+        {
+          "kind": "towerOnHitStatus",
+          "status": {
+            "type": "shock",
+            "durationTicks": 60
+          }
+        }
+      ],
+      "description": "0费使目标塔攻击附3秒感电。"
+    },
+    "iconFrame": 14,
+    "unlock": {
+      "type": "account",
+      "level": 2
+    }
+  },
+  {
+    "id": "spike_trap",
+    "name": "尖刺陷阱",
+    "type": "trap",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "spike_trap"
+      }
+    ],
+    "description": "在路径布设尖刺陷阱(4次)。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费在路径布设尖刺陷阱(4次)。"
+    },
+    "iconFrame": 15,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "wood_barricade",
+    "name": "木栅栏",
+    "type": "barricade",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "wood_barricade"
+      }
+    ],
+    "description": "在路径建木栅栏阻挡地面敌人。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费在路径建木栅栏阻挡地面敌人。"
+    },
+    "iconFrame": 16,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "tactical_shift",
+    "name": "战术调遣",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "returnFromDiscard",
+        "count": 1
+      },
+      {
+        "kind": "gainEnergy",
+        "amount": 1
+      }
+    ],
+    "description": "从弃牌堆随机回手1张并+1能量。消耗。",
+    "upgraded": {
+      "cost": 0,
+      "exhaust": true,
+      "effects": [
+        {
+          "kind": "returnFromDiscard",
+          "count": 2
+        },
+        {
+          "kind": "gainEnergy",
+          "amount": 1
+        }
+      ],
+      "description": "0费从弃牌堆随机回手2张并+1能量。消耗。"
+    },
+    "iconFrame": 17,
+    "unlock": {
+      "type": "account",
+      "level": 6
+    }
+  },
+  {
+    "id": "split_shot",
+    "name": "散射组件",
+    "type": "boost",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerMultishot",
+        "add": 1
+      }
+    ],
+    "description": "单体塔额外攻击1个目标。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费使单体塔额外攻击1个目标。"
+    },
+    "iconFrame": 18,
+    "unlock": {
+      "type": "account",
+      "level": 7
+    }
+  },
+  {
+    "id": "last_stand",
+    "name": "背水一战",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "tempBuff",
+        "stat": "towerDamageMul",
+        "value": 1.35,
+        "durationTicks": "wave"
+      },
+      {
+        "kind": "conditional",
+        "coreHpBelowPct": 0.5,
+        "then": [
+          {
+            "kind": "shieldCore",
+            "amount": 8
+          }
+        ]
+      }
+    ],
+    "description": "本波塔伤+35%；血量半下+8护盾。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "tempBuff",
+          "stat": "towerDamageMul",
+          "value": 1.5,
+          "durationTicks": "wave"
+        },
+        {
+          "kind": "conditional",
+          "coreHpBelowPct": 0.5,
+          "then": [
+            {
+              "kind": "shieldCore",
+              "amount": 8
+            }
+          ]
+        }
+      ],
+      "description": "耗1费本波塔伤+50%；血量半下+8护盾。消耗。"
+    },
+    "iconFrame": 19,
+    "unlock": {
+      "type": "account",
+      "level": 9
+    }
+  },
+  {
+    "id": "overdrive_gear",
+    "name": "极限齿轮",
+    "type": "boost",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerCooldownMul",
+        "mul": 0.75
+      }
+    ],
+    "description": "目标塔攻击间隔-25%。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费使目标塔攻击间隔-25%。"
+    },
+    "iconFrame": 20,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "flare_pylon_card",
+    "name": "照明桩",
+    "type": "trap",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "flare_pylon"
+      }
+    ],
+    "description": "在路径架设照明桩，提供3格光照持续2波。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费在路径架设照明桩，提供3格光照持续2波。"
+    },
+    "iconFrame": 21,
+    "unlock": {
+      "type": "account",
+      "level": 4
+    }
+  },
+  {
+    "id": "prism_relay_card",
+    "name": "聚光折射塔",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "prism_relay"
+      }
+    ],
+    "description": "建造聚光折射塔。自带大范围强光并灼烧敌人。",
+    "upgraded": {
+      "cost": 2,
+      "description": "2费建造聚光折射塔。自带大范围强光并灼烧敌人。"
+    },
+    "iconFrame": 22,
+    "unlock": {
+      "type": "account",
+      "level": 5
+    }
+  },
+  {
+    "id": "signal_flare",
+    "name": "信号照明弹",
+    "type": "spell",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "illuminateArea",
+        "radius": 3.2,
+        "durationTicks": 140,
+        "level": 2
+      },
+      {
+        "kind": "drawCards",
+        "count": 1
+      }
+    ],
+    "description": "0费照亮3.2格为明亮7秒，并抽1张牌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "illuminateArea",
+          "radius": 4,
+          "durationTicks": 200,
+          "level": 2
+        },
+        {
+          "kind": "drawCards",
+          "count": 2
+        }
+      ],
+      "description": "0费照亮4.0格为明亮10秒，并抽2张牌。"
+    },
+    "iconFrame": 23,
+    "unlock": {
+      "type": "account",
+      "level": 6
+    }
+  },
+  {
+    "id": "beam_sweep",
+    "name": "极光横扫",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "sweepBeam",
+        "damage": 22,
+        "element": "fire"
+      }
+    ],
+    "description": "灯塔光束全图横扫，照亮所有敌人并造成22火伤。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "sweepBeam",
+          "damage": 30,
+          "element": "fire"
+        }
+      ],
+      "description": "1费灯塔光束全图横扫，照亮全敌并造成30火伤。"
+    },
+    "iconFrame": 24,
+    "unlock": {
+      "type": "account",
+      "level": 11
+    }
+  },
+  {
+    "id": "field_repair",
+    "name": "现场检修",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "starter",
+    "target": "tower",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "upgradeTower"
+      }
+    ],
+    "description": "免费将目标塔升1级。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费免费将目标塔升1级。"
+    },
+    "iconFrame": 25,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "forge_cannon",
+    "name": "熔炉炮台",
+    "type": "tower",
+    "cost": 4,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "forge_cannon"
+      }
+    ],
+    "description": "建造熔炉炮台。每次击杀永久增伤。",
+    "upgraded": {
+      "cost": 3,
+      "description": "耗3费建造熔炉炮台。每次击杀永久增伤。"
+    },
+    "iconFrame": 26,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "blueprints",
+    "name": "蓝图筹备",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "freeUpgrades",
+        "count": 1
+      },
+      {
+        "kind": "drawCards",
+        "count": 1
+      }
+    ],
+    "description": "下1次升级免费并抽1张牌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "freeUpgrades",
+          "count": 2
+        },
+        {
+          "kind": "drawCards",
+          "count": 1
+        }
+      ],
+      "description": "下2次升级免费并抽1张牌。"
+    },
+    "iconFrame": 27,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "thermal_blast",
+    "name": "热震爆破",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "damageStatused",
+        "damage": 24,
+        "element": "fire",
+        "status": "chill"
+      }
+    ],
+    "description": "1费对所有冰冻敌人造成24点火焰伤害。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "damageStatused",
+          "damage": 32,
+          "element": "fire",
+          "status": "chill"
+        }
+      ],
+      "description": "1费对所有冰冻敌人造成32点火焰伤害。"
+    },
+    "iconFrame": 28,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "quick_build",
+    "name": "速建支架",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "nextCardCostReduce",
+        "cardType": "tower",
+        "amount": 2,
+        "count": 1
+      },
+      {
+        "kind": "drawByType",
+        "cardType": "tower",
+        "count": 1
+      }
+    ],
+    "description": "抽1张塔牌且其费用-2。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费抽1张塔牌且其费用-2。"
+    },
+    "iconFrame": 29,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "tower_grid",
+    "name": "电网互联",
+    "type": "boost",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerNetwork",
+        "perTowerBonus": 0.12,
+        "radius": 2
+      }
+    ],
+    "description": "2格内每座其他塔使其伤+12%。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerNetwork",
+          "perTowerBonus": 0.18,
+          "radius": 2
+        }
+      ],
+      "description": "2格内每座其他塔使其伤+18%。"
+    },
+    "iconFrame": 30,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "master_upgrade",
+    "name": "大师锻造",
+    "type": "spell",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "tower",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "setTowerLevel",
+        "level": 3,
+        "damageMul": 1.2
+      }
+    ],
+    "description": "目标塔直达3级且伤+20%。消耗。",
+    "upgraded": {
+      "cost": 2,
+      "effects": [
+        {
+          "kind": "setTowerLevel",
+          "level": 3,
+          "damageMul": 1.35
+        }
+      ],
+      "description": "耗2费目标塔直达3级且伤+35%。消耗。"
+    },
+    "iconFrame": 31,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "workshop",
+    "name": "工坊蓝图",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "workshop"
+      }
+    ],
+    "description": "能力：升级费-15%，建塔+5物资。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用工坊蓝图：升级费-15%，建塔+5物资。消耗。"
+    },
+    "iconFrame": 32,
+    "unlock": {
+      "type": "mastery",
+      "level": 2
+    }
+  },
+  {
+    "id": "blaze_furnace",
+    "name": "炽热熔炉",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "blaze_furnace"
+      }
+    ],
+    "description": "能力：火伤+25%，燃烧上限+2。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用炽热熔炉：火伤+25%，燃烧上限+2。消耗。"
+    },
+    "iconFrame": 33,
+    "unlock": {
+      "type": "mastery",
+      "level": 3
+    }
+  },
+  {
+    "id": "ember_flare",
+    "name": "余烬照明弹",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "point",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "illuminateArea",
+        "radius": 3.5,
+        "durationTicks": 160,
+        "level": 2
+      },
+      {
+        "kind": "areaDamage",
+        "damage": 16,
+        "element": "fire",
+        "radius": 2.2,
+        "applyStatus": {
+          "type": "burn",
+          "stacks": 2
+        }
+      }
+    ],
+    "description": "照亮3.5格为明亮8秒，造成16火伤并附2层燃烧。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "illuminateArea",
+          "radius": 4,
+          "durationTicks": 220,
+          "level": 2
+        },
+        {
+          "kind": "areaDamage",
+          "damage": 24,
+          "element": "fire",
+          "radius": 2.5,
+          "applyStatus": {
+            "type": "burn",
+            "stacks": 3
+          }
+        }
+      ],
+      "description": "照亮4.0格为明亮11秒，造成24火伤并附3层燃烧。"
+    },
+    "iconFrame": 34,
+    "unlock": {
+      "type": "mastery",
+      "level": 6
+    }
+  },
+  {
+    "id": "lighthouse_beam",
+    "name": "光束聚焦",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "focusBeam",
+        "durationTicks": 160,
+        "damageMul": 1.75
+      },
+      {
+        "kind": "sweepBeam",
+        "damage": 24,
+        "element": "fire"
+      }
+    ],
+    "description": "8秒内主光束伤害加成提至×1.75，并全图横扫照亮所有敌人造成24火伤。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "focusBeam",
+          "durationTicks": 200,
+          "damageMul": 1.9
+        },
+        {
+          "kind": "sweepBeam",
+          "damage": 34,
+          "element": "fire"
+        }
+      ],
+      "description": "1费10秒内主光束伤害加成提至×1.9，并全图横扫照亮所有敌人造成34火伤。"
+    },
+    "iconFrame": 35,
+    "unlock": {
+      "type": "mastery",
+      "level": 7
+    }
+  },
+  {
+    "id": "prism_lens_card",
+    "name": "聚光棱镜",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tower",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerRangeAdd",
+        "add": 0.65
+      }
+    ],
+    "description": "目标塔射程+0.65并扩展其光域。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerRangeAdd",
+          "add": 1
+        }
+      ],
+      "description": "目标塔射程+1.0并扩展其光域。"
+    },
+    "iconFrame": 36,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "solar_focus",
+    "name": "烈日聚能",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "focusBeam",
+        "durationTicks": 100,
+        "damageMul": 1.45
+      },
+      {
+        "kind": "gainSupplies",
+        "amount": 12
+      }
+    ],
+    "description": "5秒内光束增伤提至×1.45并获12物资。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "focusBeam",
+          "durationTicks": 140,
+          "damageMul": 1.6
+        },
+        {
+          "kind": "gainSupplies",
+          "amount": 20
+        }
+      ],
+      "description": "7秒内光束增伤提至×1.6并获20物资。"
+    },
+    "iconFrame": 37,
+    "unlock": {
+      "type": "mastery",
+      "level": 4
+    }
+  },
+  {
+    "id": "brazier_ignite",
+    "name": "传火炬焰",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "illuminateArea",
+        "radius": 3,
+        "durationTicks": 180,
+        "level": 2
+      },
+      {
+        "kind": "areaStatus",
+        "radius": 2.4,
+        "status": {
+          "type": "burn",
+          "stacks": 3
+        }
+      }
+    ],
+    "description": "点亮区域并照亮9秒，施加3层燃烧。",
+    "upgraded": {
+      "cost": 0,
+      "effects": [
+        {
+          "kind": "illuminateArea",
+          "radius": 3.6,
+          "durationTicks": 220,
+          "level": 2
+        },
+        {
+          "kind": "areaStatus",
+          "radius": 2.8,
+          "status": {
+            "type": "burn",
+            "stacks": 4
+          }
+        }
+      ],
+      "description": "0费点亮区域并照亮11秒，施加4层燃烧。"
+    },
+    "iconFrame": 38,
+    "unlock": {
+      "type": "mastery",
+      "level": 5
+    }
+  },
+  {
+    "id": "spark_bolt",
+    "name": "电弧箭",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "starter",
+    "target": "point",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "singleTarget",
+        "damage": 16,
+        "element": "lightning",
+        "searchRadius": 1.5,
+        "applyStatus": {
+          "type": "shock",
+          "durationTicks": 40
+        }
+      }
+    ],
+    "description": "对最近敌造成16雷伤并感电。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "singleTarget",
+          "damage": 24,
+          "element": "lightning",
+          "searchRadius": 1.5,
+          "applyStatus": {
+            "type": "shock",
+            "durationTicks": 40
+          }
+        }
+      ],
+      "description": "对最近敌造成24雷伤并感电。"
+    },
+    "iconFrame": 39,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "charge_cell",
+    "name": "充能电池",
+    "type": "spell",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "starter",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "gainCharge",
+        "amount": 2
+      }
+    ],
+    "description": "获得2点充能。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "gainCharge",
+          "amount": 3
+        }
+      ],
+      "description": "获得3点充能。"
+    },
+    "iconFrame": 40,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "storm_spire",
+    "name": "风暴尖塔",
+    "type": "tower",
+    "cost": 4,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "storm_spire"
+      }
+    ],
+    "description": "建造风暴尖塔。高频多链闪电。",
+    "upgraded": {
+      "cost": 3,
+      "description": "耗3费建造风暴尖塔。高频多链闪电。"
+    },
+    "iconFrame": 41,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "arc_discharge",
+    "name": "电弧释放",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "consumeChargeDamage",
+        "perCharge": 14,
+        "element": "lightning",
+        "chains": 4
+      }
+    ],
+    "description": "消耗全部充能，每点14雷伤链4敌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "consumeChargeDamage",
+          "perCharge": 18,
+          "element": "lightning",
+          "chains": 5
+        }
+      ],
+      "description": "消耗全部充能，每点18雷伤链5敌。"
+    },
+    "iconFrame": 42,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "energy_tap",
+    "name": "导能分流",
+    "type": "spell",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "convertCharge",
+        "chargeCost": 2,
+        "energyGain": 2
+      }
+    ],
+    "description": "消耗2充能，获得2能量。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "convertCharge",
+          "chargeCost": 2,
+          "energyGain": 3
+        }
+      ],
+      "description": "消耗2充能，获得3能量。"
+    },
+    "iconFrame": 43,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "spell_echo",
+    "name": "法术回响",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "nextSpellRepeat",
+        "count": 1
+      }
+    ],
+    "description": "下一张法术牌额外结算1次。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费使下一张法术牌额外结算1次。"
+    },
+    "iconFrame": 44,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "recall_spell",
+    "name": "记忆回溯",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "returnLastSpell"
+      },
+      {
+        "kind": "gainCharge",
+        "amount": 1
+      }
+    ],
+    "description": "将上张打出的法术回手并+1充能。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费将上张打出的法术回手并+1充能。"
+    },
+    "iconFrame": 45,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "ball_lightning",
+    "name": "球状闪电",
+    "type": "spell",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "randomHits",
+        "hits": 8,
+        "damage": 16,
+        "element": "lightning"
+      }
+    ],
+    "description": "随机8次雷击，每次16雷伤。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "randomHits",
+          "hits": 11,
+          "damage": 18,
+          "element": "lightning"
+        }
+      ],
+      "description": "随机11次雷击，每次18雷伤。"
+    },
+    "iconFrame": 46,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "storm_conduit",
+    "name": "风暴导管",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "storm_conduit"
+      }
+    ],
+    "description": "能力：施法额外+1充能，上限+4。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用风暴导管：施法额外+1充能，上限+4。消耗。"
+    },
+    "iconFrame": 47,
+    "unlock": {
+      "type": "mastery",
+      "level": 2
+    }
+  },
+  {
+    "id": "supercharge",
+    "name": "极限蓄能",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "gainCharge",
+        "amount": 5
+      },
+      {
+        "kind": "drawByType",
+        "cardType": "spell",
+        "count": 1
+      }
+    ],
+    "description": "获得5充能并抽1张法术。消耗。",
+    "upgraded": {
+      "cost": 0,
+      "effects": [
+        {
+          "kind": "gainCharge",
+          "amount": 6
+        },
+        {
+          "kind": "drawByType",
+          "cardType": "spell",
+          "count": 1
+        }
+      ],
+      "description": "0费获得6充能并抽1张法术。消耗。"
+    },
+    "iconFrame": 48,
+    "unlock": {
+      "type": "mastery",
+      "level": 5
+    }
+  },
+  {
+    "id": "shock_burst",
+    "name": "闪光雷暴",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "sweepBeam",
+        "damage": 10,
+        "element": "lightning"
+      },
+      {
+        "kind": "damageStatused",
+        "damage": 34,
+        "element": "lightning",
+        "status": "shock"
+      }
+    ],
+    "description": "激荡主光束照亮全图并造10雷伤，再对全部感电敌造成34雷伤。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "sweepBeam",
+          "damage": 16,
+          "element": "lightning"
+        },
+        {
+          "kind": "damageStatused",
+          "damage": 48,
+          "element": "lightning",
+          "status": "shock"
+        }
+      ],
+      "description": "激荡主光束照亮全图并造16雷伤，再对全部感电敌造成48雷伤。"
+    },
+    "iconFrame": 49,
+    "unlock": {
+      "type": "mastery",
+      "level": 6
+    }
+  },
+  {
+    "id": "tempest_fury",
+    "name": "苍穹雷暴",
+    "type": "spell",
+    "cost": 4,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "consumeChargeDamage",
+        "perCharge": 22,
+        "element": "lightning",
+        "chains": 8
+      },
+      {
+        "kind": "applyStatusAll",
+        "status": {
+          "type": "shock",
+          "durationTicks": 80
+        }
+      }
+    ],
+    "description": "消耗全部充能，每点22雷伤链8敌。消耗。",
+    "upgraded": {
+      "cost": 3,
+      "effects": [
+        {
+          "kind": "consumeChargeDamage",
+          "perCharge": 28,
+          "element": "lightning",
+          "chains": 8
+        },
+        {
+          "kind": "applyStatusAll",
+          "status": {
+            "type": "shock",
+            "durationTicks": 80
+          }
+        }
+      ],
+      "description": "耗3费消耗全部充能，每点28雷伤链8敌。消耗。"
+    },
+    "iconFrame": 50,
+    "unlock": {
+      "type": "mastery",
+      "level": 7
+    }
+  },
+  {
+    "id": "lightning_beacon",
+    "name": "雷光信标",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "illuminateArea",
+        "radius": 3,
+        "durationTicks": 120,
+        "level": 2
+      },
+      {
+        "kind": "areaDamage",
+        "damage": 18,
+        "element": "lightning",
+        "radius": 2,
+        "applyStatus": {
+          "type": "shock",
+          "durationTicks": 60
+        }
+      },
+      {
+        "kind": "gainCharge",
+        "amount": 1
+      }
+    ],
+    "description": "雷击照亮3格6秒，造18雷伤+感电并+1充能。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "illuminateArea",
+          "radius": 3.5,
+          "durationTicks": 160,
+          "level": 2
+        },
+        {
+          "kind": "areaDamage",
+          "damage": 26,
+          "element": "lightning",
+          "radius": 2.4,
+          "applyStatus": {
+            "type": "shock",
+            "durationTicks": 80
+          }
+        },
+        {
+          "kind": "gainCharge",
+          "amount": 2
+        }
+      ],
+      "description": "雷击照亮3.5格8秒，造26雷伤+感电并+2充能。"
+    },
+    "iconFrame": 51,
+    "unlock": {
+      "type": "mastery",
+      "level": 3
+    }
+  },
+  {
+    "id": "overload_arc",
+    "name": "超载电弧",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "chargeScaledDamageAll",
+        "perCharge": 7,
+        "element": "lightning"
+      },
+      {
+        "kind": "gainCharge",
+        "amount": 2
+      }
+    ],
+    "description": "不耗充能，每点对全场造7雷伤并再+2充能。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "chargeScaledDamageAll",
+          "perCharge": 10,
+          "element": "lightning"
+        },
+        {
+          "kind": "gainCharge",
+          "amount": 3
+        }
+      ],
+      "description": "不耗充能，每点对全场造10雷伤并再+3充能。"
+    },
+    "iconFrame": 52,
+    "unlock": {
+      "type": "mastery",
+      "level": 4
+    }
+  },
+  {
+    "id": "hex_bolt",
+    "name": "咒印弹",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "starter",
+    "target": "point",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "singleTarget",
+        "damage": 10,
+        "element": "none",
+        "searchRadius": 1.5,
+        "applyStatus": {
+          "type": "hex",
+          "stacks": 2
+        }
+      }
+    ],
+    "description": "造成10伤害并附加2层咒印。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "singleTarget",
+          "damage": 15,
+          "element": "none",
+          "searchRadius": 1.5,
+          "applyStatus": {
+            "type": "hex",
+            "stacks": 3
+          }
+        }
+      ],
+      "description": "造成15伤害并附加3层咒印。"
+    },
+    "iconFrame": 53,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "push_gust",
+    "name": "雾风退敌",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "pushBack",
+        "radius": 1.8,
+        "distance": 1.2,
+        "bossMul": 0.4
+      }
+    ],
+    "description": "将区域敌人推回1.2格。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "pushBack",
+          "radius": 2.3,
+          "distance": 1.6,
+          "bossMul": 0.4
+        }
+      ],
+      "description": "将更大区域敌人推回1.6格。"
+    },
+    "iconFrame": 54,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "hex_obelisk",
+    "name": "咒印方尖",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "hex_obelisk"
+      }
+    ],
+    "description": "建造方尖塔。范围脉冲叠加咒印。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造方尖塔。范围脉冲叠加咒印。"
+    },
+    "iconFrame": 55,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "frost_mine",
+    "name": "寒冰地雷",
+    "type": "trap",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "frost_mine"
+      }
+    ],
+    "description": "路径布设寒冰地雷(2次冰冻)。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费路径布设寒冰地雷(2次冰冻)。"
+    },
+    "iconFrame": 56,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "spring_pad",
+    "name": "弹射板",
+    "type": "trap",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "spring_pad"
+      }
+    ],
+    "description": "路径布设弹射板(3次击退2格)。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费路径布设弹射板(3次击退2格)。"
+    },
+    "iconFrame": 57,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "spirit_lantern",
+    "name": "灵灯",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "spirit_lantern"
+      }
+    ],
+    "description": "建造灵灯。对3层以上咒印敌伤×2。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造灵灯。对3层以上咒印敌伤×2。"
+    },
+    "iconFrame": 58,
+    "unlock": {
+      "type": "mastery",
+      "level": 5
+    }
+  },
+  {
+    "id": "hex_spread",
+    "name": "咒印扩散",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "spreadHex",
+        "radius": 2.5
+      },
+      {
+        "kind": "areaStatus",
+        "radius": 2.5,
+        "status": {
+          "type": "hex",
+          "stacks": 1
+        }
+      }
+    ],
+    "description": "区域咒印取最高层传播并+1层。",
+    "upgraded": {
+      "cost": 0,
+      "effects": [
+        {
+          "kind": "spreadHex",
+          "radius": 3
+        },
+        {
+          "kind": "areaStatus",
+          "radius": 3,
+          "status": {
+            "type": "hex",
+            "stacks": 1
+          }
+        }
+      ],
+      "description": "0费将更大区域咒印传播并+1层。"
+    },
+    "iconFrame": 59,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "hex_detonate",
+    "name": "咒印引爆",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "detonateHex",
+        "perStack": 9
+      }
+    ],
+    "description": "清除所有咒印，每层造成9点伤害。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "detonateHex",
+          "perStack": 13
+        }
+      ],
+      "description": "清除所有咒印，每层造成13点伤害。"
+    },
+    "iconFrame": 60,
+    "unlock": {
+      "type": "mastery",
+      "level": 6
+    }
+  },
+  {
+    "id": "trap_reset",
+    "name": "陷阱重置",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "trapRecharge",
+        "amount": 2
+      },
+      {
+        "kind": "drawByType",
+        "cardType": "trap",
+        "count": 1
+      }
+    ],
+    "description": "所有陷阱次数+2并抽1张陷阱。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "trapRecharge",
+          "amount": 3
+        },
+        {
+          "kind": "drawByType",
+          "cardType": "trap",
+          "count": 1
+        }
+      ],
+      "description": "所有陷阱次数+3并抽1张陷阱。"
+    },
+    "iconFrame": 61,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "hex_harvest",
+    "name": "咒印收割",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "suppliesFromHex",
+        "perStack": 2
+      },
+      {
+        "kind": "drawCards",
+        "count": 1
+      }
+    ],
+    "description": "场上每层咒印得2物资并抽1牌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "suppliesFromHex",
+          "perStack": 3
+        },
+        {
+          "kind": "drawCards",
+          "count": 1
+        }
+      ],
+      "description": "场上每层咒印得3物资并抽1牌。"
+    },
+    "iconFrame": 62,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "hex_ritual",
+    "name": "咒印仪式",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "hex_ritual"
+      }
+    ],
+    "description": "能力：每波开局全场+1咒印，陷阱伤+25%。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用咒印仪式：每波+1咒印，陷阱伤+25%。消耗。"
+    },
+    "iconFrame": 63,
+    "unlock": {
+      "type": "mastery",
+      "level": 2
+    }
+  },
+  {
+    "id": "doom_mark",
+    "name": "破雾印记",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "point",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "singleTarget",
+        "damage": 22,
+        "element": "none",
+        "searchRadius": 2,
+        "applyStatus": {
+          "type": "hex",
+          "stacks": 5
+        }
+      },
+      {
+        "kind": "illuminateArea",
+        "radius": 2.5,
+        "durationTicks": 120,
+        "level": 1
+      }
+    ],
+    "description": "单体22伤并加5层咒印，显形周围2.5格暗雾6秒。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "singleTarget",
+          "damage": 32,
+          "element": "none",
+          "searchRadius": 2.2,
+          "applyStatus": {
+            "type": "hex",
+            "stacks": 6
+          }
+        },
+        {
+          "kind": "illuminateArea",
+          "radius": 3,
+          "durationTicks": 160,
+          "level": 1
+        }
+      ],
+      "description": "单体32伤并加6层咒印，显形周围3.0格暗雾8秒。"
+    },
+    "iconFrame": 64,
+    "unlock": {
+      "type": "mastery",
+      "level": 7
+    }
+  },
+  {
+    "id": "shadow_ambush",
+    "name": "暗雾伏击",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "areaDamage",
+        "damage": 22,
+        "element": "none",
+        "radius": 2,
+        "applyStatus": {
+          "type": "hex",
+          "stacks": 2
+        }
+      },
+      {
+        "kind": "trapRecharge",
+        "amount": 1
+      }
+    ],
+    "description": "区域22伤+2咒印，并令全场陷阱次数+1。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "areaDamage",
+          "damage": 32,
+          "element": "none",
+          "radius": 2.4,
+          "applyStatus": {
+            "type": "hex",
+            "stacks": 3
+          }
+        },
+        {
+          "kind": "trapRecharge",
+          "amount": 2
+        }
+      ],
+      "description": "区域32伤+3咒印，并令全场陷阱次数+2。"
+    },
+    "iconFrame": 65,
+    "unlock": {
+      "type": "mastery",
+      "level": 3
+    }
+  },
+  {
+    "id": "gloom_lantern",
+    "name": "幽雾提灯",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "applyStatusAll",
+        "status": {
+          "type": "hex",
+          "stacks": 2
+        }
+      },
+      {
+        "kind": "drawCards",
+        "count": 1
+      }
+    ],
+    "description": "令全场敌人显形并附加2层咒印，抽1张牌。",
+    "upgraded": {
+      "cost": 0,
+      "effects": [
+        {
+          "kind": "applyStatusAll",
+          "status": {
+            "type": "hex",
+            "stacks": 3
+          }
+        },
+        {
+          "kind": "drawCards",
+          "count": 1
+        }
+      ],
+      "description": "0费令全场敌人显形并附加3层咒印，抽1张牌。"
+    },
+    "iconFrame": 66,
+    "unlock": {
+      "type": "mastery",
+      "level": 4
+    }
+  },
+  {
+    "id": "brace_shield",
+    "name": "举盾戒备",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "starter",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "shieldCore",
+        "amount": 6
+      }
+    ],
+    "description": "获得6点本场灯芯护盾。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "shieldCore",
+          "amount": 9
+        }
+      ],
+      "description": "获得9点本场灯芯护盾。"
+    },
+    "iconFrame": 67,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "ballista_tower",
+    "name": "重弩塔",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "ballista_tower"
+      }
+    ],
+    "description": "建造重弩塔。直线穿透物理攻击。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造重弩塔。直线穿透物理攻击。"
+    },
+    "iconFrame": 68,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "repeater_tower",
+    "name": "连弩塔",
+    "type": "tower",
+    "cost": 3,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "repeater_tower"
+      }
+    ],
+    "description": "建造连弩塔。极高射速物理塔。",
+    "upgraded": {
+      "cost": 2,
+      "description": "耗2费建造连弩塔。极高射速物理塔。"
+    },
+    "iconFrame": 69,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "thorn_wall",
+    "name": "荆棘壁垒",
+    "type": "barricade",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "thorn_wall"
+      }
+    ],
+    "description": "建荆棘壁垒(120血，反伤8)。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费建荆棘壁垒(120血，反伤8)。"
+    },
+    "iconFrame": 70,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "ember_wall",
+    "name": "余烬火墙",
+    "type": "barricade",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "pathTile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "ember_wall"
+      }
+    ],
+    "description": "建余烬火墙(140血，灼烧受阻敌)。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费建余烬火墙(140血，灼烧受阻敌)。"
+    },
+    "iconFrame": 71,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "wall_repair",
+    "name": "紧急修筑",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "barricadeHeal",
+        "amount": 60
+      },
+      {
+        "kind": "shieldCore",
+        "amount": 3
+      }
+    ],
+    "description": "所有路障回60血并得3护盾。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "barricadeHeal",
+          "amount": 95
+        },
+        {
+          "kind": "shieldCore",
+          "amount": 5
+        }
+      ],
+      "description": "所有路障回95血并得5护盾。"
+    },
+    "iconFrame": 72,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "shield_bash",
+    "name": "盾击猛撞",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "point",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "shieldBash",
+        "mul": 4,
+        "radius": 1.8
+      }
+    ],
+    "description": "区域造成护盾×4的物理伤害。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "shieldBash",
+          "mul": 6,
+          "radius": 2.2
+        }
+      ],
+      "description": "大区域造成护盾×6的物理伤害。"
+    },
+    "iconFrame": 73,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "compound_fund",
+    "name": "复利清算",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "gainSuppliesPct",
+        "pct": 0.4,
+        "max": 50
+      }
+    ],
+    "description": "获得当前物资40%(上限50)。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "gainSuppliesPct",
+          "pct": 0.6,
+          "max": 80
+        }
+      ],
+      "description": "获得当前物资60%(上限80)。"
+    },
+    "iconFrame": 74,
+    "unlock": {
+      "type": "mastery",
+      "level": 6
+    }
+  },
+  {
+    "id": "pay_to_win",
+    "name": "重金火力",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 20,
+    "rarity": "uncommon",
+    "target": "point",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "areaDamage",
+        "damage": 55,
+        "element": "physical",
+        "radius": 2
+      }
+    ],
+    "description": "耗1能20物资，区域55物理伤害。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "areaDamage",
+          "damage": 75,
+          "element": "physical",
+          "radius": 2.4
+        }
+      ],
+      "description": "耗1能20物资，大区域75物理伤害。"
+    },
+    "iconFrame": 75,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "war_chest",
+    "name": "军资库",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "war_chest"
+      }
+    ],
+    "description": "能力：击杀+2物资，清波+3护盾。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用军资库：击杀+2物资，清波+3护盾。消耗。"
+    },
+    "iconFrame": 76,
+    "unlock": {
+      "type": "mastery",
+      "level": 2
+    }
+  },
+  {
+    "id": "bastion_oath",
+    "name": "堡垒誓言",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": true,
+    "effects": [
+      {
+        "kind": "battlePower",
+        "powerId": "bastion_oath"
+      }
+    ],
+    "description": "能力：路障血+30%，每4秒回15血。消耗。",
+    "upgraded": {
+      "cost": 1,
+      "description": "耗1费启用堡垒誓言：路障血+30%，每4秒回15血。消耗。"
+    },
+    "iconFrame": 77,
+    "unlock": {
+      "type": "mastery",
+      "level": 3
+    }
+  },
+  {
+    "id": "desperate_vow",
+    "name": "绝境反攻",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "shieldCore",
+        "amount": 10
+      },
+      {
+        "kind": "conditional",
+        "coreHpBelowPct": 0.5,
+        "then": [
+          {
+            "kind": "gainEnergy",
+            "amount": 2
+          },
+          {
+            "kind": "drawCards",
+            "count": 2
+          }
+        ]
+      }
+    ],
+    "description": "得10护盾；半血下+2能并抽2牌。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "shieldCore",
+          "amount": 14
+        },
+        {
+          "kind": "conditional",
+          "coreHpBelowPct": 0.5,
+          "then": [
+            {
+              "kind": "gainEnergy",
+              "amount": 2
+            },
+            {
+              "kind": "drawCards",
+              "count": 2
+            }
+          ]
+        }
+      ],
+      "description": "耗1费得14护盾；半血下+2能并抽2牌。"
+    },
+    "iconFrame": 78,
+    "unlock": {
+      "type": "mastery",
+      "level": 7
+    }
+  },
+  {
+    "id": "beam_bulwark",
+    "name": "光铸壁垒",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "none",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "shieldCore",
+        "amount": 7
+      },
+      {
+        "kind": "focusBeam",
+        "durationTicks": 80,
+        "damageMul": 1.35
+      }
+    ],
+    "description": "获7点护盾，且4秒内光束增伤提至×1.35。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "shieldCore",
+          "amount": 11
+        },
+        {
+          "kind": "focusBeam",
+          "durationTicks": 120,
+          "damageMul": 1.45
+        }
+      ],
+      "description": "获11点护盾，且6秒内光束增伤提至×1.45。"
+    },
+    "iconFrame": 79,
+    "unlock": {
+      "type": "mastery",
+      "level": 4
+    }
+  },
+  {
+    "id": "radiant_ram",
+    "name": "耀光冲锋",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "point",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "illuminateArea",
+        "radius": 2.8,
+        "durationTicks": 100,
+        "level": 2
+      },
+      {
+        "kind": "areaDamage",
+        "damage": 26,
+        "element": "physical",
+        "radius": 2.2
+      },
+      {
+        "kind": "pushBack",
+        "radius": 2.2,
+        "distance": 1.8,
+        "bossMul": 0.5
+      }
+    ],
+    "description": "照亮区域5秒，造成26物理伤并击退1.8格。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "illuminateArea",
+          "radius": 3.4,
+          "durationTicks": 140,
+          "level": 2
+        },
+        {
+          "kind": "areaDamage",
+          "damage": 36,
+          "element": "physical",
+          "radius": 2.6
+        },
+        {
+          "kind": "pushBack",
+          "radius": 2.6,
+          "distance": 2.2,
+          "bossMul": 0.5
+        }
+      ],
+      "description": "1费照亮区域7秒，造成36物理伤并击退2.2格。"
+    },
+    "iconFrame": 80,
+    "unlock": {
+      "type": "mastery",
+      "level": 5
+    }
+  },
+  {
+    "id": "curse_fog_rot",
+    "name": "雾蚀",
+    "type": "curse",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "curse",
+    "target": "none",
+    "pool": "curse",
+    "unplayable": true,
+    "curseEffect": "loseEnergyOnDraw",
+    "exhaust": false,
+    "effects": [],
+    "description": "不可打出。抽到时-1能量(不低于0)。",
+    "upgraded": {
+      "description": "不可打出。抽到时-1能量(不低于0)。"
+    },
+    "iconFrame": 81,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "curse_rust",
+    "name": "锈蚀",
+    "type": "curse",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "curse",
+    "target": "none",
+    "pool": "curse",
+    "unplayable": true,
+    "curseEffect": "towerDamagePenaltyInHand",
+    "exhaust": false,
+    "effects": [],
+    "description": "不可打出。在手牌时所有塔伤-10%。",
+    "upgraded": {
+      "description": "不可打出。在手牌时所有塔伤-10%。"
+    },
+    "iconFrame": 82,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "curse_greed",
+    "name": "贪婪",
+    "type": "curse",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "curse",
+    "target": "none",
+    "pool": "curse",
+    "unplayable": true,
+    "curseEffect": "loseEmbersAtBattleEnd",
+    "exhaust": false,
+    "effects": [],
+    "description": "不可打出。战后在牌组中则-10余烬。",
+    "upgraded": {
+      "description": "不可打出。战后在牌组中则-10余烬。"
+    },
+    "iconFrame": 83,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "curse_dread",
+    "name": "恐惧",
+    "type": "curse",
+    "cost": 0,
+    "supplyCost": 0,
+    "rarity": "curse",
+    "target": "none",
+    "pool": "curse",
+    "unplayable": true,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [],
+    "description": "不可打出。占据手牌空间。",
+    "upgraded": {
+      "description": "不可打出。占据手牌空间。"
+    },
+    "iconFrame": 84,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "hex_snare_card",
+    "name": "咒印套索",
+    "type": "trap",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "pathTile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "hex_snare"
+      }
+    ],
+    "description": "布设咒印套索(3次，2层咒印+定身1.5秒)。",
+    "upgraded": {
+      "cost": 0,
+      "description": "0费布设咒印套索(3次，2层咒印+定身1.5秒)。"
+    },
+    "iconFrame": 85,
+    "unlock": {
+      "type": "account",
+      "level": 4
+    }
+  },
+  {
+    "id": "miasma_pool_card",
+    "name": "瘴气毒沼",
+    "type": "trap",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "pathTile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "miasma_pool"
+      }
+    ],
+    "description": "布设持续10秒的瘴气池，每秒蚀伤并叠1层咒印。",
+    "upgraded": {
+      "cost": 1,
+      "description": "1费布设持续10秒的瘴气池，每秒蚀伤并叠1层咒印。"
+    },
+    "iconFrame": 86,
+    "unlock": {
+      "type": "account",
+      "level": 7
+    }
+  },
+  {
+    "id": "iron_bastion_card",
+    "name": "铁壁堡垒",
+    "type": "barricade",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "rare",
+    "target": "pathTile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildStructure",
+        "structureId": "iron_bastion"
+      },
+      {
+        "kind": "shieldCore",
+        "amount": 5
+      }
+    ],
+    "description": "建造铁壁堡垒(220血，反伤4)并获5护盾。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "buildStructure",
+          "structureId": "iron_bastion"
+        },
+        {
+          "kind": "shieldCore",
+          "amount": 8
+        }
+      ],
+      "description": "1费建铁壁堡垒(220血，反伤4)并获8护盾。"
+    },
+    "iconFrame": 87,
+    "unlock": {
+      "type": "account",
+      "level": 8
+    }
+  },
+  {
+    "id": "beacon_mortar",
+    "name": "照明迫击炮",
+    "type": "tower",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "beacon_mortar"
+      }
+    ],
+    "description": "建造照明迫击炮。远距火焰溅射，炮弹落点生成3秒强光区。",
+    "upgraded": {
+      "cost": 1,
+      "description": "1费建造照明迫击炮。远距火焰溅射，落点生成3秒强光区。"
+    },
+    "iconFrame": 88,
+    "unlock": {
+      "type": "account",
+      "level": 3
+    }
+  },
+  {
+    "id": "mirror_pylon",
+    "name": "棱镜反射",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "lamplighter",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerLitBoost",
+        "cooldownMul": 0.72,
+        "lightRadiusAdd": 1.4
+      }
+    ],
+    "description": "强化1座塔：光照半径+1.4，处于强光时攻速+38%。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerLitBoost",
+          "cooldownMul": 0.65,
+          "lightRadiusAdd": 2.0
+        }
+      ],
+      "description": "强化1座塔：光照半径+2.0，处于强光时攻速+54%。"
+    },
+    "iconFrame": 89,
+    "unlock": {
+      "type": "account",
+      "level": 6
+    }
+  },
+  {
+    "id": "arc_pylon_card",
+    "name": "导雷尖柱",
+    "type": "tower",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "common",
+    "target": "tile",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "arc_pylon"
+      }
+    ],
+    "description": "建造导雷尖柱。每次施放法术自动追加连锁闪电并+1充能。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "buildTower",
+          "towerId": "arc_pylon",
+          "level": 2
+        }
+      ],
+      "description": "建造Lv2导雷尖柱。每次施法自动追加连锁闪电并+1充能。"
+    },
+    "iconFrame": 90,
+    "unlock": {
+      "type": "account",
+      "level": 2
+    }
+  },
+  {
+    "id": "overcharge_coil",
+    "name": "超载线圈",
+    "type": "boost",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "stormcaller",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerChargeScaling",
+        "perCharge": 1.3
+      },
+      {
+        "kind": "gainCharge",
+        "amount": 3
+      }
+    ],
+    "description": "强化1座塔：每点充能+1.3基础伤，并立即+3充能。",
+    "upgraded": {
+      "cost": 1,
+      "effects": [
+        {
+          "kind": "towerChargeScaling",
+          "perCharge": 1.7
+        },
+        {
+          "kind": "gainCharge",
+          "amount": 4
+        }
+      ],
+      "description": "1费强化塔：每点充能+1.7基础伤，并立即+4充能。"
+    },
+    "iconFrame": 91,
+    "unlock": {
+      "type": "account",
+      "level": 10
+    }
+  },
+  {
+    "id": "dusk_censer_card",
+    "name": "暮雾香炉",
+    "type": "tower",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "dusk_censer"
+      }
+    ],
+    "description": "建造暮雾香炉。无视暗雾直接索敌叠咒印，暗格伤×1.4。",
+    "upgraded": {
+      "cost": 1,
+      "description": "1费建造暮雾香炉。无视暗雾直接索敌叠咒印，暗格伤×1.4。"
+    },
+    "iconFrame": 92,
+    "unlock": {
+      "type": "account",
+      "level": 3
+    }
+  },
+  {
+    "id": "shadow_ward",
+    "name": "暗影结界",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "mistweaver",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerDarkSight",
+        "darkDamageMul": 1.35,
+        "fortify": true
+      }
+    ],
+    "description": "强化1座塔：免疫封塔与熄光，可索敌暗格目标且暗格伤×1.35。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerDarkSight",
+          "darkDamageMul": 1.55,
+          "fortify": true
+        }
+      ],
+      "description": "强化1座塔：免疫封塔与熄光，可索敌暗格目标且暗格伤×1.55。"
+    },
+    "iconFrame": 93,
+    "unlock": {
+      "type": "account",
+      "level": 12
+    }
+  },
+  {
+    "id": "bastion_turret_card",
+    "name": "壁垒机炮",
+    "type": "tower",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tile",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "buildTower",
+        "towerId": "bastion_turret"
+      }
+    ],
+    "description": "建造壁垒机炮。邻近每座路障使其伤害+25%(上限+100%)。",
+    "upgraded": {
+      "cost": 1,
+      "description": "1费建造壁垒机炮。邻近每座路障使其伤害+25%(上限+100%)。"
+    },
+    "iconFrame": 94,
+    "unlock": {
+      "type": "account",
+      "level": 5
+    }
+  },
+  {
+    "id": "bulwark_refit",
+    "name": "堡垒改装",
+    "type": "boost",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "tower",
+    "pool": "ironwarden",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "towerArmorPierce",
+        "ignoreArmorPct": 0.5,
+        "shieldOnKill": 2
+      }
+    ],
+    "description": "强化1座塔：无视50%护甲，且每次击杀回复2点灯芯护盾。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "towerArmorPierce",
+          "ignoreArmorPct": 0.75,
+          "shieldOnKill": 3
+        }
+      ],
+      "description": "强化1座塔：无视75%护甲，且每次击杀回复3点灯芯护盾。"
+    },
+    "iconFrame": 95,
+    "unlock": {
+      "type": "account",
+      "level": 13
+    }
+  },
+  {
+    "id": "combust_surge",
+    "name": "余烬引爆",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "combustAll",
+        "bonusPerStack": 6,
+        "radius": 1.6,
+        "retainRatio": 0.5
+      }
+    ],
+    "description": "引爆全场燃烧，每层+6火伤，保留半层。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "combustAll",
+          "bonusPerStack": 10,
+          "radius": 2.0,
+          "retainRatio": 0.5
+        }
+      ],
+      "description": "大范围引爆燃烧，每层+10火伤，留半层。"
+    },
+    "iconFrame": 96,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "shatter_wave",
+    "name": "极寒碎裂",
+    "type": "spell",
+    "cost": 2,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "shatterFrozen",
+        "damage": 34,
+        "shredPct": 0.5,
+        "refundEnergyOnKill": 1,
+        "drawOnKill": 1
+      }
+    ],
+    "description": "削冰敌50%甲盾并34火伤热震，杀返能抽牌。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "shatterFrozen",
+          "damage": 48,
+          "shredPct": 0.65,
+          "refundEnergyOnKill": 1,
+          "drawOnKill": 1
+        }
+      ],
+      "description": "削冰敌65%甲盾并48火伤热震，杀返能抽牌。"
+    },
+    "iconFrame": 97,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "chain_detonate",
+    "name": "连环引信",
+    "type": "spell",
+    "cost": 1,
+    "supplyCost": 0,
+    "rarity": "uncommon",
+    "target": "none",
+    "pool": "neutral",
+    "unplayable": false,
+    "curseEffect": "none",
+    "exhaust": false,
+    "effects": [
+      {
+        "kind": "detonateAllTraps",
+        "damageMul": 1.2,
+        "radius": 1.8,
+        "rootTicks": 20
+      }
+    ],
+    "description": "免费引爆全场陷阱1.2倍伤并定身1秒。",
+    "upgraded": {
+      "effects": [
+        {
+          "kind": "detonateAllTraps",
+          "damageMul": 1.6,
+          "radius": 2.1,
+          "rootTicks": 30
+        }
+      ],
+      "description": "免费引爆全场陷阱1.6倍伤并定身1.5秒。"
+    },
+    "iconFrame": 98,
+    "unlock": {
+      "type": "default"
+    }
+  }
+]

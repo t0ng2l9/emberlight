@@ -1,0 +1,844 @@
+[
+  {
+    "id": "ev_shrine",
+    "title": "废弃灯龛",
+    "text": "海雾笼罩着一座布满苔藓的石制灯龛，微弱的余温仍在石壁间流转。",
+    "acts": [
+      1,
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "祈祷",
+        "outcomes": [
+          {
+            "kind": "heal",
+            "pct": 0.25
+          }
+        ],
+        "resultText": "暖流涌入灯芯，恢复了部分生命。"
+      },
+      {
+        "label": "献祭 60 余烬",
+        "requires": {
+          "embersAtLeast": 60
+        },
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": -60
+          },
+          {
+            "kind": "relic",
+            "relic": "randomCommon"
+          }
+        ],
+        "resultText": "灯龛在余烬中裂开，露出一件遗物。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你默默致意后继续赶路。"
+      }
+    ]
+  },
+  {
+    "id": "ev_scrapyard",
+    "title": "沉船残骸",
+    "text": "退潮后礁石间露出半截货船骨架，甲板缝隙里似乎卡着物资箱。",
+    "acts": [
+      1
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "搜寻零件",
+        "outcomes": [
+          {
+            "kind": "chance",
+            "p": 0.6,
+            "success": [
+              {
+                "kind": "relic",
+                "relic": "randomCommon"
+              }
+            ],
+            "failure": [
+              {
+                "kind": "damage",
+                "amount": 6
+              }
+            ]
+          }
+        ],
+        "resultText": "你在锈蚀船舱中翻找着可用的物件。"
+      },
+      {
+        "label": "搬走箱子",
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": 55
+          }
+        ],
+        "resultText": "箱中装满了尚未熄灭的余烬。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你避开了摇摇欲坠的残骸。"
+      }
+    ]
+  },
+  {
+    "id": "ev_wandering_smith",
+    "title": "流浪铁匠",
+    "text": "风雪与浓雾中传来清脆的敲击声，一位独眼匠人正守着便携火炉。",
+    "acts": [
+      1,
+      2,
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "锻造 1 张卡（50 余烬）",
+        "requires": {
+          "embersAtLeast": 50
+        },
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": -50
+          },
+          {
+            "kind": "upgradeCard",
+            "count": 1,
+            "random": false
+          }
+        ],
+        "resultText": "匠人熟练地为你的卡牌重铸了结构。"
+      },
+      {
+        "label": "免费随机锻造 2 张",
+        "outcomes": [
+          {
+            "kind": "upgradeCard",
+            "count": 2,
+            "random": true
+          },
+          {
+            "kind": "damage",
+            "amount": 5
+          }
+        ],
+        "resultText": "炉火骤然炸裂，两张卡得以强化，你也受了轻伤。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "铁匠点点头，继续独自锻打。"
+      }
+    ]
+  },
+  {
+    "id": "ev_fog_merchant",
+    "title": "雾中商贩",
+    "text": "披着湿漉斗篷的行商推着小车，车架上挂满叮当作响的玻璃瓶。",
+    "acts": [
+      1,
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "75 余烬买随机秘药×2",
+        "requires": {
+          "embersAtLeast": 75
+        },
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": -75
+          },
+          {
+            "kind": "consumable",
+            "consumable": "random"
+          },
+          {
+            "kind": "consumable",
+            "consumable": "random"
+          }
+        ],
+        "resultText": "你挑走了两瓶封蜡完好的秘药。"
+      },
+      {
+        "label": "变卖随机 1 卡",
+        "outcomes": [
+          {
+            "kind": "removeCard",
+            "count": 1
+          },
+          {
+            "kind": "embers",
+            "amount": 60
+          }
+        ],
+        "resultText": "行商收走了一张卡牌并付给你余烬。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "商贩很快隐没进浓雾深处。"
+      }
+    ]
+  },
+  {
+    "id": "ev_lost_keeper",
+    "title": "迷途守夜人",
+    "text": "一名灯火微弱的同伴靠在路标旁喘息，怀中紧抱着染灰的包裹。",
+    "acts": [
+      1
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "分给口粮",
+        "requires": {
+          "hpAbove": 10
+        },
+        "outcomes": [
+          {
+            "kind": "damage",
+            "amount": 5
+          },
+          {
+            "kind": "chooseCard",
+            "rarity": "rare",
+            "count": 3
+          }
+        ],
+        "resultText": "你分出部分火种助他脱险，他将珍藏的秘术赠予你。"
+      },
+      {
+        "label": "拿走他的遗物",
+        "outcomes": [
+          {
+            "kind": "relic",
+            "relic": "randomCommon"
+          },
+          {
+            "kind": "curse",
+            "card": "curse_dread"
+          }
+        ],
+        "resultText": "你夺走了遗物，沉重的愧疚化作恐惧缠上心头。"
+      },
+      {
+        "label": "道别",
+        "outcomes": [],
+        "resultText": "你们互相道了声保重便各自前行。"
+      }
+    ]
+  },
+  {
+    "id": "ev_tidal_chest",
+    "title": "潮汐宝箱",
+    "text": "涨潮即将淹没的浅滩上锁着一只铜箍木箱，周围阴影正在聚拢。",
+    "acts": [
+      1
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "强行撬开",
+        "outcomes": [
+          {
+            "kind": "relic",
+            "relic": "randomUncommon"
+          },
+          {
+            "kind": "battle",
+            "nodeType": "battle"
+          }
+        ],
+        "resultText": "箱锁崩开的一瞬，雾兽从暗潮中扑了出来！"
+      },
+      {
+        "label": "取走外围余烬",
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": 45
+          }
+        ],
+        "resultText": "你迅速收集了散落的余烬便撤离浅滩。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "海浪很快吞没了木箱。"
+      }
+    ]
+  },
+  {
+    "id": "ev_mirror_pool",
+    "title": "镜面水洼",
+    "text": "无风的洼地中积着漆黑如墨的海水，倒映出的灯火格外清晰。",
+    "acts": [
+      1,
+      2,
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "复制 1 张卡",
+        "outcomes": [
+          {
+            "kind": "duplicateCard"
+          },
+          {
+            "kind": "damage",
+            "amount": 5
+          }
+        ],
+        "resultText": "水面浮出卡牌的镜像，寒意也随之刺骨。"
+      },
+      {
+        "label": "净化 1 张卡",
+        "outcomes": [
+          {
+            "kind": "removeCard",
+            "count": 1
+          }
+        ],
+        "resultText": "杂念随涟漪沉入水底消失不见。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你没有惊动那片静谧的水面。"
+      }
+    ]
+  },
+  {
+    "id": "ev_frozen_altar",
+    "title": "冰封祭坛",
+    "text": "晶莹的蓝冰包裹着一座古老祭坛，表面刻着献祭火种的铭文。",
+    "acts": [
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "献血 8 点",
+        "requires": {
+          "hpAbove": 12
+        },
+        "outcomes": [
+          {
+            "kind": "damage",
+            "amount": 8
+          },
+          {
+            "kind": "relic",
+            "relic": "randomRare"
+          }
+        ],
+        "resultText": "冰层应声碎裂，献出珍稀的远古遗物。"
+      },
+      {
+        "label": "冥想",
+        "outcomes": [
+          {
+            "kind": "upgradeCard",
+            "count": 1,
+            "random": false
+          }
+        ],
+        "resultText": "你在静默中领悟了更精炼的施法手法。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "刺骨寒意迫使你远离祭坛。"
+      }
+    ]
+  },
+  {
+    "id": "ev_ice_cave",
+    "title": "冰窟避难",
+    "text": "暴雪骤起，你找到一处背风的天然冰窟，深处隐约传来低沉呼吸。",
+    "acts": [
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "生火取暖",
+        "outcomes": [
+          {
+            "kind": "heal",
+            "pct": 0.35
+          }
+        ],
+        "resultText": "短暂的休整让灯火重焕生机。"
+      },
+      {
+        "label": "深入探险",
+        "outcomes": [
+          {
+            "kind": "battle",
+            "nodeType": "elite"
+          }
+        ],
+        "resultText": "栖息在冰窟深处的强敌被火光惊醒！"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "风雪稍歇，你起身踏上冰路。"
+      }
+    ]
+  },
+  {
+    "id": "ev_frost_transmute",
+    "title": "霜晶熔炉",
+    "text": "一座奇异的蓝焰熔炉正在冰壁间自燃，能重塑一切投入其中的物品。",
+    "acts": [
+      2,
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "转化 2 张卡",
+        "outcomes": [
+          {
+            "kind": "transformCard",
+            "count": 2
+          }
+        ],
+        "resultText": "两张旧牌在蓝焰中蜕变为全新的可能。"
+      },
+      {
+        "label": "熔炼换余烬",
+        "outcomes": [
+          {
+            "kind": "removeCard",
+            "count": 1
+          },
+          {
+            "kind": "embers",
+            "amount": 75
+          }
+        ],
+        "resultText": "一张卡牌化作纯净的余烬落入炉灰。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你熄灭了指尖试探的火花离开。"
+      }
+    ]
+  },
+  {
+    "id": "ev_shipwreck_vault",
+    "title": "冰船金库",
+    "text": "冻结在冰川中的旗舰货舱大门敞开，金银与余烬在寒光下闪耀。",
+    "acts": [
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "拿走全部",
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": 140
+          },
+          {
+            "kind": "curse",
+            "card": "curse_greed"
+          }
+        ],
+        "resultText": "满载的财富让你生出难填的贪念。"
+      },
+      {
+        "label": "只拿一小袋",
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": 60
+          }
+        ],
+        "resultText": "你克制住欲望，只取了够用的余烬。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "冰层发出碎裂警告，你迅速退开。"
+      }
+    ]
+  },
+  {
+    "id": "ev_frozen_library",
+    "title": "冻土书库",
+    "text": "半埋在雪堆里的拱形藏书室还保存着防潮羊皮卷与战术典籍。",
+    "acts": [
+      2
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "研读法典",
+        "outcomes": [
+          {
+            "kind": "chooseCard",
+            "rarity": "any",
+            "count": 3
+          },
+          {
+            "kind": "chooseCard",
+            "rarity": "any",
+            "count": 3
+          }
+        ],
+        "resultText": "你一口气抄录了两份实用的战术记录。"
+      },
+      {
+        "label": "撕下残页",
+        "outcomes": [
+          {
+            "kind": "card",
+            "card": "randomRare"
+          },
+          {
+            "kind": "damage",
+            "amount": 6
+          }
+        ],
+        "resultText": "魔法反噬灼伤了双手，但你夺得一页稀有奥秘。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你不忍破坏封存的典籍，掩门离开。"
+      }
+    ]
+  },
+  {
+    "id": "ev_snow_alchemist",
+    "title": "雪地炼金师",
+    "text": "一位用冰块冷却蒸馏器的炼金师正在记录沸点，见你靠近便举起试管。",
+    "acts": [
+      2,
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "试喝未知药剂",
+        "outcomes": [
+          {
+            "kind": "chance",
+            "p": 0.5,
+            "success": [
+              {
+                "kind": "maxHp",
+                "amount": 10
+              },
+              {
+                "kind": "heal",
+                "pct": 0.3
+              }
+            ],
+            "failure": [
+              {
+                "kind": "damage",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "resultText": "药液入喉的瞬间，剧烈反应在你体内翻涌。"
+      },
+      {
+        "label": "购买秘药（40 余烬）",
+        "requires": {
+          "embersAtLeast": 40
+        },
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": -40
+          },
+          {
+            "kind": "consumable",
+            "consumable": "random"
+          }
+        ],
+        "resultText": "你稳妥地买下了一瓶成品秘药。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "炼金师耸耸肩，继续调试火候。"
+      }
+    ]
+  },
+  {
+    "id": "ev_spore_grove",
+    "title": "孢子林地",
+    "text": "荧光菌盖铺满林间空地，空气中飘浮着既危险又诱人的发光孢子。",
+    "acts": [
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "采集菌核",
+        "outcomes": [
+          {
+            "kind": "relic",
+            "relic": "randomRare"
+          },
+          {
+            "kind": "curse",
+            "card": "curse_fog_rot"
+          }
+        ],
+        "resultText": "菌核中藏着珍宝，腐雾却也侵入了你的行囊。"
+      },
+      {
+        "label": "焚烧净化",
+        "outcomes": [
+          {
+            "kind": "heal",
+            "pct": 0.25
+          },
+          {
+            "kind": "removeCard",
+            "count": 1
+          }
+        ],
+        "resultText": "火焰烧尽了毒障与繁杂的旧物。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你捂住口鼻快步穿过林地。"
+      }
+    ]
+  },
+  {
+    "id": "ev_ancient_root",
+    "title": "古树根须",
+    "text": "盘根错节的巨木根系挡在路口，树皮裂缝渗出温热的琥珀色树液。",
+    "acts": [
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "献祭 10 血",
+        "requires": {
+          "hpAbove": 14
+        },
+        "outcomes": [
+          {
+            "kind": "damage",
+            "amount": 10
+          },
+          {
+            "kind": "upgradeCard",
+            "count": 2,
+            "random": false
+          }
+        ],
+        "resultText": "古根吸饮火种后，为你的两张牌镀上坚韧年轮。"
+      },
+      {
+        "label": "汲取汁液",
+        "outcomes": [
+          {
+            "kind": "maxHp",
+            "amount": 8
+          }
+        ],
+        "resultText": "微甜的树液延展了灯芯的承载上限。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你跨过粗壮的根须继续深入。"
+      }
+    ]
+  },
+  {
+    "id": "ev_dark_pact",
+    "title": "幽暗契约",
+    "text": "枯树洞中悬着一张以灰烬书写的羊皮契约，散发着令人不安的诱惑。",
+    "acts": [
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "签下契约",
+        "outcomes": [
+          {
+            "kind": "relic",
+            "relic": "randomRare"
+          },
+          {
+            "kind": "relic",
+            "relic": "randomUncommon"
+          },
+          {
+            "kind": "curse",
+            "card": "curse_rust"
+          }
+        ],
+        "resultText": "两件遗物落入掌心，武器却蒙上了难除的锈迹。"
+      },
+      {
+        "label": "撕毁契约",
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": 80
+          }
+        ],
+        "resultText": "契约燃尽后留下滚烫的余烬。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "你转身不理会树洞中的低语。"
+      }
+    ]
+  },
+  {
+    "id": "ev_whispering_well",
+    "title": "低语之井",
+    "text": "古井深处回荡着层层叠叠的回声，井沿刻着交换命运的标尺。",
+    "acts": [
+      3
+    ],
+    "unlock": {
+      "type": "default"
+    },
+    "choices": [
+      {
+        "label": "投掷 50 余烬",
+        "requires": {
+          "embersAtLeast": 50
+        },
+        "outcomes": [
+          {
+            "kind": "embers",
+            "amount": -50
+          },
+          {
+            "kind": "chooseCard",
+            "rarity": "rare",
+            "count": 3
+          }
+        ],
+        "resultText": "井水托起三张珍稀卷轴供你择一。"
+      },
+      {
+        "label": "投掷 1 张卡",
+        "outcomes": [
+          {
+            "kind": "transformCard",
+            "count": 1
+          },
+          {
+            "kind": "heal",
+            "pct": 0.2
+          }
+        ],
+        "resultText": "古井吞下旧牌，吐出新卡与甘泉。"
+      },
+      {
+        "label": "离开",
+        "outcomes": [],
+        "resultText": "回声渐渐平息在井底。"
+      }
+    ]
+  },
+  {
+    "id": "ev_mycelium_web",
+    "title": "菌丝网络",
+    "text": "发光的白色菌丝像脉搏般连通整片林地，仿佛能复制一切触碰之物。",
+    "acts": [
+      3
+    ],
+    "unlock": {
+      "type": "account",
+      "level": 10
+    },
+    "choices": [
+      {
+        "label": "接入网络",
+        "outcomes": [
+          {
+            "kind": "duplicateCard"
+          },
+          {
+            "kind": "upgradeCard",
+            "count": 1,
+            "random": true
+          },
+          {
+            "kind": "damage",
+            "amount": 8
+          }
+        ],
+        "resultText": "菌丝模仿并强化了你的牌组，同时也吸食了火种。"
+      },
+      {
+        "label": "切断离开",
+        "outcomes": [],
+        "resultText": "你斩断缠上靴筒的菌丝迅速撤离。"
+      }
+    ]
+  }
+]

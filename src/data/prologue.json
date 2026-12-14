@@ -1,0 +1,71 @@
+{
+  "battles": [
+    {
+      "map": "a1_m1",
+      "coreHp": 50,
+      "deck": [
+        "arrow_tower",
+        "frost_totem",
+        "fireball",
+        "flare_pylon_card",
+        "field_repair",
+        "flame_brazier",
+        "fireball",
+        "sharpen",
+        "quick_draw",
+        "arrow_tower"
+      ],
+      "waves": [
+        {
+          "groups": [
+            { "enemy": "wisp", "count": 6, "intervalTicks": 22, "delayTicks": 0, "spawn": 0 }
+          ]
+        },
+        {
+          "groups": [
+            { "enemy": "crawler", "count": 3, "intervalTicks": 30, "delayTicks": 0, "spawn": 0 },
+            { "enemy": "runner", "count": 3, "intervalTicks": 24, "delayTicks": 40, "spawn": 0 }
+          ]
+        },
+        {
+          "groups": [
+            { "enemy": "barnacle_hulk", "count": 1, "intervalTicks": 0, "delayTicks": 0, "spawn": 0 },
+            { "enemy": "wisp", "count": 8, "intervalTicks": 18, "delayTicks": 30, "spawn": 0 }
+          ]
+        }
+      ],
+      "tutorialSteps": [
+        {
+          "trigger": "start",
+          "text": "①操控灯束：拖动地图空白处（或按A/D）旋转主光束，照亮暗雾空地！光束内塔伤+25%、敌速-15%。",
+          "highlight": "map"
+        },
+        {
+          "trigger": "beamMoved",
+          "text": "②搭建冰火防线：手牌已备齐！点击下方【箭塔】与【霜冻图腾】，建在亮格或高台（+15%伤射）上。",
+          "highlight": "hand"
+        },
+        {
+          "trigger": "twoTowersBuilt",
+          "text": "③开启第一波：防线初成！留好【火球术】，点右下【开始波次】或按Space迎战雾潮。",
+          "highlight": "startWave"
+        },
+        {
+          "trigger": "waveStarted",
+          "text": "④打出冰火热震：等【霜冻图腾】冻住敌人后，点【火球术】瞄准（0.25×子弹时间）砸向冰冻怪，触发1.5×热震爆发！",
+          "highlight": "hand"
+        },
+        {
+          "trigger": "comboTriggered",
+          "text": "⑤升级与Lv.3觉醒：漂亮！点击已建的塔花物资升至Lv.3（或用【现场检修】免费升1级），自选A/B分支觉醒！",
+          "highlight": "tower"
+        },
+        {
+          "trigger": "towerLv3",
+          "text": "⑥稳住防线：暗雾每波收缩！可在路径放【照明桩】扩视野，右键花1能量重铸换牌，清完剩余波次即通关！",
+          "highlight": "startWave"
+        }
+      ]
+    }
+  ]
+}

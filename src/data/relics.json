@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "oil_flask",
+    "name": "灯油瓶",
+    "description": "升级费-15%，战斗开局+10物资。",
+    "rarity": "starter",
+    "pool": "lamplighter",
+    "effects": [
+      {
+        "kind": "upgradeCostMul",
+        "value": 0.85
+      },
+      {
+        "kind": "startSupplies",
+        "value": 10
+      }
+    ],
+    "iconFrame": 0,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "master_wrench",
+    "name": "匠师扳手",
+    "description": "首座塔伤+30%，每场1次免费升级。",
+    "rarity": "starter",
+    "pool": "lamplighter",
+    "effects": [
+      {
+        "kind": "firstTowerBoost",
+        "effect": {
+          "kind": "towerDamageMul",
+          "mul": 1.3
+        }
+      },
+      {
+        "kind": "trigger",
+        "on": "battleStart",
+        "effects": [
+          {
+            "kind": "freeUpgrades",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "iconFrame": 1,
+    "unlock": {
+      "type": "mastery",
+      "level": 8
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "copper_rod",
+    "name": "避雷铜杆",
+    "description": "开局+2充能，雷伤+15%。",
+    "rarity": "starter",
+    "pool": "stormcaller",
+    "effects": [
+      {
+        "kind": "startCharge",
+        "value": 2
+      },
+      {
+        "kind": "elementDamageMul",
+        "element": "lightning",
+        "value": 1.15
+      }
+    ],
+    "iconFrame": 2,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "arc_capacitor",
+    "name": "电弧电容",
+    "description": "充能上限+5，每波开始+2充能。",
+    "rarity": "starter",
+    "pool": "stormcaller",
+    "effects": [
+      {
+        "kind": "maxCharge",
+        "value": 5
+      },
+      {
+        "kind": "trigger",
+        "on": "waveStart",
+        "effects": [
+          {
+            "kind": "gainCharge",
+            "amount": 2
+          }
+        ]
+      }
+    ],
+    "iconFrame": 3,
+    "unlock": {
+      "type": "mastery",
+      "level": 8
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "fog_bell",
+    "name": "雾铃",
+    "description": "敌人出生带1层咒印，陷阱伤+20%。",
+    "rarity": "starter",
+    "pool": "mistweaver",
+    "effects": [
+      {
+        "kind": "enemySpawnStatus",
+        "status": {
+          "type": "hex",
+          "stacks": 1
+        }
+      },
+      {
+        "kind": "trapDamageMul",
+        "value": 1.2
+      }
+    ],
+    "iconFrame": 4,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "curse_idol",
+    "name": "咒偶",
+    "description": "每波全场+2咒印，陷阱次数+1。",
+    "rarity": "starter",
+    "pool": "mistweaver",
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "waveStart",
+        "effects": [
+          {
+            "kind": "applyStatusAll",
+            "status": {
+              "type": "hex",
+              "stacks": 2
+            }
+          }
+        ]
+      },
+      {
+        "kind": "trapChargesAdd",
+        "value": 1
+      }
+    ],
+    "iconFrame": 5,
+    "unlock": {
+      "type": "mastery",
+      "level": 8
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "iron_buckler",
+    "name": "铁盾徽",
+    "description": "每场开局+4护盾，路障血+15%。",
+    "rarity": "starter",
+    "pool": "ironwarden",
+    "effects": [
+      {
+        "kind": "startShield",
+        "value": 4
+      },
+      {
+        "kind": "barricadeHpMul",
+        "value": 1.15
+      }
+    ],
+    "iconFrame": 6,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "guild_ledger",
+    "name": "商会账本",
+    "description": "击杀+1物资，战后额外+12余烬。",
+    "rarity": "starter",
+    "pool": "ironwarden",
+    "effects": [
+      {
+        "kind": "killSupplies",
+        "value": 1
+      },
+      {
+        "kind": "battleEndEmbers",
+        "value": 12
+      }
+    ],
+    "iconFrame": 7,
+    "unlock": {
+      "type": "mastery",
+      "level": 8
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "flint_stone",
+    "name": "燧石",
+    "description": "火焰伤害+20%。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "elementDamageMul",
+        "element": "fire",
+        "value": 1.2
+      }
+    ],
+    "iconFrame": 8,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "frost_shard",
+    "name": "冰晶碎片",
+    "description": "冰冻持续时间+35%。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "chillDurationMul",
+        "value": 1.35
+      }
+    ],
+    "iconFrame": 9,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "amber_battery",
+    "name": "琥珀电池",
+    "description": "战斗开局+1能量。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "startEnergy",
+        "value": 1
+      }
+    ],
+    "iconFrame": 10,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "whetstone",
+    "name": "磨刀石",
+    "description": "物理伤害+2(护甲前)。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "physicalFlat",
+        "value": 2
+      }
+    ],
+    "iconFrame": 11,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "spyglass",
+    "name": "望远镜",
+    "description": "所有塔射程+0.3。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "towerRangeAdd",
+        "value": 0.3
+      }
+    ],
+    "iconFrame": 12,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "lantern_oil",
+    "name": "亮灯油",
+    "description": "灯芯上限+8并回8血。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "maxCoreHp",
+        "value": 8
+      },
+      {
+        "kind": "onPickup",
+        "heal": 8
+      }
+    ],
+    "iconFrame": 13,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "stat"
+  },
+  {
+    "id": "quick_satchel",
+    "name": "灯芯火柴",
+    "description": "每建3座塔触发一次3格强光脉冲，开局多抽1张牌。",
+    "rarity": "common",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "lightBurstOnBuild",
+        "everyN": 3,
+        "radius": 3
+      },
+      {
+        "kind": "startDraw",
+        "value": 1
+      }
+    ],
+    "iconFrame": 14,
+    "unlock": {
+      "type": "account",
+      "level": 4
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "everburning_coal",
+    "name": "不熄炭",
+    "description": "燃烧状态永不过期。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "burnNoExpire"
+      }
+    ],
+    "iconFrame": 15,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "war_drum",
+    "name": "逐雾号角",
+    "description": "每波开局主光束高速横扫全图2秒并加速能量回复。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "waveStartBeamSweep",
+        "durationTicks": 40
+      },
+      {
+        "kind": "startEnergy",
+        "value": 1
+      }
+    ],
+    "iconFrame": 16,
+    "unlock": {
+      "type": "account",
+      "level": 7
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "anvil_charm",
+    "name": "铁砧护符",
+    "description": "篝火锻造可升级2张卡。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "forgeCount",
+        "value": 2
+      }
+    ],
+    "iconFrame": 17,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "blood_lantern",
+    "name": "孤光灯笼",
+    "description": "主光束伤害加成提至×1.45，半血以下全局伤+25%。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "beamDamageMulSet",
+        "value": 1.45
+      },
+      {
+        "kind": "globalDamageMul",
+        "value": 1.25,
+        "when": "coreBelowHalf"
+      }
+    ],
+    "iconFrame": 18,
+    "unlock": {
+      "type": "account",
+      "level": 9
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "silver_gear",
+    "name": "暗影捕兽夹",
+    "description": "在暗雾中击杀敌人返还1点能量（每波限3次）。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "darkKillRefundEnergy",
+        "maxPerWave": 3
+      }
+    ],
+    "iconFrame": 19,
+    "unlock": {
+      "type": "account",
+      "level": 8
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "trap_kit",
+    "name": "机关盒",
+    "description": "战初随机放2尖刺陷阱，陷阱+1次。",
+    "rarity": "uncommon",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "startRandomTraps",
+        "count": 2
+      },
+      {
+        "kind": "trapChargesAdd",
+        "value": 1
+      }
+    ],
+    "iconFrame": 20,
+    "unlock": {
+      "type": "account",
+      "level": 10
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "phoenix_feather",
+    "name": "不死鸟之羽",
+    "description": "灯芯归零时恢复至50%血(限1次)。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "phoenix"
+      }
+    ],
+    "iconFrame": 21,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "void_compass",
+    "name": "虚空罗盘",
+    "description": "地图可前往下一层任意节点。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "freeMapMove"
+      }
+    ],
+    "iconFrame": 22,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "twin_barrel",
+    "name": "双管枪管",
+    "description": "所有单体塔额外攻击1目标。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "multishot",
+        "value": 1
+      }
+    ],
+    "iconFrame": 23,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "frost_heart",
+    "name": "永冬之心",
+    "description": "所有敌人常驻20%减速。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "permanentChill",
+        "value": 0.2
+      }
+    ],
+    "iconFrame": 24,
+    "unlock": {
+      "type": "account",
+      "level": 12
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "storm_crown",
+    "name": "风暴之冠",
+    "description": "每打出3张法术+1能量并抽1牌。",
+    "rarity": "rare",
+    "pool": "stormcaller",
+    "effects": [
+      {
+        "kind": "trigger",
+        "on": "spellPlayed",
+        "everyN": 3,
+        "effects": [
+          {
+            "kind": "gainEnergy",
+            "amount": 1
+          },
+          {
+            "kind": "drawCards",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "iconFrame": 25,
+    "unlock": {
+      "type": "account",
+      "level": 13
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "mirror_shard",
+    "name": "魔镜碎片",
+    "description": "奖励多1选项，25%为升级卡。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "cardRewardChoices",
+        "value": 1
+      },
+      {
+        "kind": "upgradedRewardChance",
+        "value": 0.25
+      }
+    ],
+    "iconFrame": 26,
+    "unlock": {
+      "type": "account",
+      "level": 14
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "chrono_sand",
+    "name": "稳光沙漏",
+    "description": "前2波免疫雾潮收缩，能量回复加快至2.0秒。",
+    "rarity": "rare",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "fogTideImmuneWaves",
+        "value": 2
+      },
+      {
+        "kind": "energyRegenTicks",
+        "value": 40
+      }
+    ],
+    "iconFrame": 27,
+    "unlock": {
+      "type": "account",
+      "level": 16
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "pocket_furnace",
+    "name": "余烬传火",
+    "description": "每次塔升级或觉醒时，自动点亮最近1个火盆基座。",
+    "rarity": "shop",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "lightBrazierOnUpgrade"
+      }
+    ],
+    "iconFrame": 28,
+    "unlock": {
+      "type": "account",
+      "level": 11
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "cursed_engine",
+    "name": "诅咒引擎",
+    "description": "开局/上限+2能；拾取加1张雾蚀。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "startEnergy",
+        "value": 2
+      },
+      {
+        "kind": "energyCap",
+        "value": 2
+      },
+      {
+        "kind": "onPickup",
+        "addCurse": "curse_fog_rot"
+      }
+    ],
+    "iconFrame": 29,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "abyssal_lens",
+    "name": "深渊透镜",
+    "description": "全伤害+30%；篝火不可休息。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "globalDamageMul",
+        "value": 1.3,
+        "when": "always"
+      },
+      {
+        "kind": "restHealDisabled"
+      }
+    ],
+    "iconFrame": 30,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "ember_core",
+    "name": "余烬核心",
+    "description": "能量2秒回1；敌人移速+15%。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "energyRegenTicks",
+        "value": 40
+      },
+      {
+        "kind": "enemySpeedMul",
+        "value": 1.15
+      }
+    ],
+    "iconFrame": 31,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "merchants_crown",
+    "name": "暴君商冠",
+    "description": "余烬+60%并立得150；商店贵25%。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "emberGainMul",
+        "value": 1.6
+      },
+      {
+        "kind": "onPickup",
+        "embers": 150
+      },
+      {
+        "kind": "shopPriceMul",
+        "value": 1.25
+      }
+    ],
+    "iconFrame": 32,
+    "unlock": {
+      "type": "default"
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "overclock_heart",
+    "name": "超频心脏",
+    "description": "法术费-1(最低0)，塔牌费+1。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "spellCostDelta",
+        "value": -1
+      },
+      {
+        "kind": "towerCostDelta",
+        "value": 1
+      }
+    ],
+    "iconFrame": 33,
+    "unlock": {
+      "type": "account",
+      "level": 15
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "architect_seal",
+    "name": "匠神印玺",
+    "description": "塔费-1、升级-25%；加1张锈蚀。",
+    "rarity": "boss",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "towerCostDelta",
+        "value": -1
+      },
+      {
+        "kind": "upgradeCostMul",
+        "value": 0.75
+      },
+      {
+        "kind": "onPickup",
+        "addCurse": "curse_rust"
+      }
+    ],
+    "iconFrame": 34,
+    "unlock": {
+      "type": "account",
+      "level": 17
+    },
+    "tag": "rule"
+  },
+  {
+    "id": "unbounded_wrench",
+    "name": "禁忌扳手",
+    "description": "【禁忌】移除所有塔的强化槽上限；代价：塔牌费用+1。",
+    "rarity": "forbidden",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "unlimitedBoosts"
+      },
+      {
+        "kind": "towerCostDelta",
+        "value": 1
+      }
+    ],
+    "iconFrame": 35,
+    "unlock": {
+      "type": "account",
+      "level": 18
+    }
+  },
+  {
+    "id": "eternal_pyre",
+    "name": "永燃柴堆",
+    "description": "【禁忌】燃烧层数无上限且永不过期，每叠满5层触发爆燃；代价：每波开始灯芯-1血。",
+    "rarity": "forbidden",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "unlimitedBurn"
+      },
+      {
+        "kind": "burnNoExpire"
+      },
+      {
+        "kind": "waveStartCoreHpLoss",
+        "value": 1
+      }
+    ],
+    "iconFrame": 36,
+    "unlock": {
+      "type": "account",
+      "level": 18
+    }
+  },
+  {
+    "id": "overdrive_core",
+    "name": "超载反应堆",
+    "description": "【禁忌】充能上限+6，超载每层增伤提至+15%；代价：每波开始灯芯-1血。",
+    "rarity": "forbidden",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "maxCharge",
+        "value": 6
+      },
+      {
+        "kind": "overloadDamagePerStack",
+        "value": 0.15
+      },
+      {
+        "kind": "waveStartCoreHpLoss",
+        "value": 1
+      }
+    ],
+    "iconFrame": 37,
+    "unlock": {
+      "type": "account",
+      "level": 19
+    }
+  },
+  {
+    "id": "abyssal_prism",
+    "name": "深渊棱镜",
+    "description": "【禁忌】主光束伤害加成提至×1.65；代价：光束转速减半且初始雾潮+1。",
+    "rarity": "forbidden",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "beamDamageMulSet",
+        "value": 1.65
+      },
+      {
+        "kind": "beamTurnMul",
+        "value": 0.5
+      },
+      {
+        "kind": "fogTideStartAdd",
+        "value": 1
+      }
+    ],
+    "iconFrame": 38,
+    "unlock": {
+      "type": "account",
+      "level": 19
+    }
+  },
+  {
+    "id": "blood_beacon",
+    "name": "血祭灯标",
+    "description": "【禁忌】Lv3觉醒同时激活A+B双分支；代价：每次觉醒消耗6点灯芯血。",
+    "rarity": "forbidden",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "dualAwakeningCostHp",
+        "value": 6
+      }
+    ],
+    "iconFrame": 39,
+    "unlock": {
+      "type": "account",
+      "level": 20
+    }
+  },
+  {
+    "id": "ash_fuse",
+    "name": "灰烬引信",
+    "description": "【燃烧引擎】爆燃波及已燃烧目标时触发二次连环爆燃，每名波及目标额外+1物资（单次连锁至多+3）。",
+    "rarity": "uncommon",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "ashFuse",
+        "bonusSupplies": 1
+      }
+    ],
+    "iconFrame": 40,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "plague_lantern",
+    "name": "瘟疫提灯",
+    "description": "【咒印引擎】咒印死亡传染半径翻倍，且每次传染释放14点暗影冲击波。",
+    "rarity": "uncommon",
+    "tag": "rule",
+    "pool": "mistweaver",
+    "effects": [
+      {
+        "kind": "plagueLantern",
+        "radiusMul": 2,
+        "waveDamage": 14
+      }
+    ],
+    "iconFrame": 41,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "quench_prism",
+    "name": "淬火棱镜",
+    "description": "【冰火引擎】热震不再清除冰冻，且立即重置2.5格内其他火/冰塔冷却（单塔每1秒限1次）。",
+    "rarity": "rare",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "quenchPrism",
+        "resetRadius": 2.5
+      }
+    ],
+    "iconFrame": 42,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "static_ring",
+    "name": "静电磁环",
+    "description": "【感电引擎】感电电弧额外弹跳+1次，且使附近塔获得2秒法术共振急速（+25%伤且攻速加快）。",
+    "rarity": "uncommon",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "staticRing",
+        "extraJumps": 1,
+        "hasteTicks": 40
+      }
+    ],
+    "iconFrame": 43,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "clockwork_reloader",
+    "name": "发条重装匣",
+    "description": "【陷阱引擎】所有在场陷阱每6秒自动补充1次触发次数，且陷阱有25%几率造成双倍暴击。",
+    "rarity": "rare",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "clockworkReloader",
+        "intervalTicks": 120,
+        "critChance": 0.25,
+        "critMult": 2
+      }
+    ],
+    "iconFrame": 44,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "recoil_winch",
+    "name": "回弹绞盘",
+    "description": "【陷阱引擎】路障受击时，自动免费联动引爆1.8格内至多2个陷阱（75%伤害，每次受击周期限1次）。",
+    "rarity": "uncommon",
+    "tag": "rule",
+    "pool": "neutral",
+    "effects": [
+      {
+        "kind": "recoilWinch",
+        "radius": 1.8
+      }
+    ],
+    "iconFrame": 45,
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "resonance_coil",
+    "name": "谐振线圈",
+    "description": "【充能引擎】每消耗4点充能，回复1点能量并将1张0费「充能电池」加入手牌（每波限3次）。",
+    "rarity": "rare",
+    "tag": "rule",
+    "pool": "stormcaller",
+    "effects": [
+      {
+        "kind": "resonanceCoil",
+        "chargeThreshold": 4,
+        "energyGain": 1,
+        "grantCard": "charge_cell"
+      }
+    ],
+    "iconFrame": 46,
+    "unlock": {
+      "type": "default"
+    }
+  }
+]

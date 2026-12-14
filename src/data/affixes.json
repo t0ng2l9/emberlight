@@ -1,0 +1,97 @@
+[
+  {
+    "id": "swift",
+    "name": "迅捷",
+    "speedMul": 1.35,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [],
+    "statusImmune": []
+  },
+  {
+    "id": "armored",
+    "name": "重甲",
+    "speedMul": 1,
+    "armorAdd": 5,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [],
+    "statusImmune": []
+  },
+  {
+    "id": "warded",
+    "name": "魔抗",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 0.5,
+    "shieldPct": 0,
+    "addAbilities": [],
+    "statusImmune": []
+  },
+  {
+    "id": "shielded",
+    "name": "护盾",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0.4,
+    "addAbilities": [],
+    "statusImmune": []
+  },
+  {
+    "id": "regenerating",
+    "name": "再生",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [{ "kind": "regen", "pct": 0.03, "everyTicks": 40 }],
+    "statusImmune": []
+  },
+  {
+    "id": "blinking",
+    "name": "闪现",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [{ "kind": "blink", "everyTicks": 140, "distance": 1.5 }],
+    "statusImmune": []
+  },
+  {
+    "id": "unstoppable",
+    "name": "不可阻挡",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [],
+    "statusImmune": ["chill", "root"],
+    "slowResistSet": 1
+  },
+  {
+    "id": "disrupting",
+    "name": "干扰",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [
+      { "kind": "disableTowers", "everyTicks": 160, "count": 1, "durationTicks": 50, "selection": "nearest" }
+    ],
+    "statusImmune": []
+  },
+  {
+    "id": "prismatic",
+    "name": "棱镜折射",
+    "speedMul": 1,
+    "armorAdd": 0,
+    "spellResistMul": 1,
+    "shieldPct": 0,
+    "addAbilities": [
+      { "kind": "hitShield", "hits": 4, "damageMul": 0.2 }
+    ],
+    "statusImmune": []
+  }
+]

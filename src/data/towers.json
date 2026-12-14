@@ -1,0 +1,723 @@
+[
+  {
+    "id": "arrow_tower",
+    "name": "箭塔",
+    "element": "physical",
+    "attack": "single",
+    "damage": 6,
+    "range": 3,
+    "cooldownTicks": 12,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [],
+    "critChance": 0.1,
+    "critMult": 2,
+    "upgradeCosts": [
+      25,
+      50
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_arrow_tower",
+    "lightRadius": 1.5,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "arrow_sniper",
+        "name": "追光狙击",
+        "description": "改为直线穿透，对明亮格内敌人必暴击。"
+      },
+      "B": {
+        "id": "arrow_volley",
+        "name": "乱箭连发",
+        "description": "3目标散射，每次命中返还1点物资（每波上限15）。"
+      }
+    }
+  },
+  {
+    "id": "cannon_tower",
+    "name": "炮塔",
+    "element": "physical",
+    "attack": "splash",
+    "damage": 14,
+    "range": 2.5,
+    "cooldownTicks": 30,
+    "targeting": "first",
+    "hitsAir": false,
+    "splashRadius": 1,
+    "onHit": [],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      40,
+      80
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_cannon_tower",
+    "lightRadius": 0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "cannon_mortar",
+        "name": "震荡迫击炮",
+        "description": "落点瞬间照亮2格并附加2层燃烧。"
+      },
+      "B": {
+        "id": "cannon_siege",
+        "name": "破城重炮",
+        "description": "单点无视护甲，对精英/Boss伤害×1.8。"
+      }
+    }
+  },
+  {
+    "id": "frost_totem",
+    "name": "霜冻图腾",
+    "element": "frost",
+    "attack": "pulse",
+    "damage": 2,
+    "range": 2,
+    "cooldownTicks": 20,
+    "targeting": "none",
+    "hitsAir": true,
+    "onHit": [
+      {
+        "type": "chill",
+        "slowPct": 0.35,
+        "durationTicks": 40
+      }
+    ],
+    "critChance": 0,
+    "critMult": 1,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0.05
+    },
+    "spriteKey": "tower_frost_totem",
+    "lightRadius": 1.8,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "frost_zero",
+        "name": "绝对零度",
+        "description": "每第3次脉冲定身射程内全敌1.5秒。"
+      },
+      "B": {
+        "id": "frost_shatter",
+        "name": "冰镜折射",
+        "description": "射程内冰冻敌人受伤害额外+35%且冰冻翻倍。"
+      }
+    }
+  },
+  {
+    "id": "flame_brazier",
+    "name": "焰火盆",
+    "element": "fire",
+    "attack": "single",
+    "damage": 3,
+    "range": 2,
+    "cooldownTicks": 16,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [
+      {
+        "type": "burn",
+        "stacks": 1
+      }
+    ],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_flame_brazier",
+    "lightRadius": 2.8,
+    "brightRadius": 1.5,
+    "awakenings": {
+      "A": {
+        "id": "flame_sun",
+        "name": "太阳炉",
+        "description": "光照扩至4.5格（中心3格明亮），攻击+2燃烧。"
+      },
+      "B": {
+        "id": "flame_nova",
+        "name": "爆燃喷口",
+        "description": "改为范围爆燃，引爆目标燃烧造成双倍伤害。"
+      }
+    }
+  },
+  {
+    "id": "tesla_coil",
+    "name": "雷电塔",
+    "element": "lightning",
+    "attack": "chain",
+    "damage": 8,
+    "range": 2.5,
+    "cooldownTicks": 24,
+    "targeting": "first",
+    "hitsAir": true,
+    "chainCount": 3,
+    "chainFalloff": 0.7,
+    "chainSearchRadius": 1.5,
+    "onHit": [
+      {
+        "type": "shock",
+        "durationTicks": 40
+      }
+    ],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      40,
+      80
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_tesla_coil",
+    "lightRadius": 1.8,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "tesla_pierce",
+        "name": "高压电弧",
+        "description": "直线穿透雷枪，每穿透1敌伤害+20%。"
+      },
+      "B": {
+        "id": "tesla_matrix",
+        "name": "雷云矩阵",
+        "description": "链跳翻倍至6敌并照亮全部落点。"
+      }
+    }
+  },
+  {
+    "id": "ember_beacon",
+    "name": "余烬灯标",
+    "element": "none",
+    "attack": "aura",
+    "damage": 0,
+    "range": 0,
+    "cooldownTicks": 0,
+    "targeting": "none",
+    "hitsAir": false,
+    "onHit": [],
+    "critChance": 0,
+    "critMult": 1,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "aura": {
+      "radius": 1.5,
+      "damageBonus": [
+        0.2,
+        0.3,
+        0.4
+      ],
+      "goldPerKill": 1
+    },
+    "spriteKey": "tower_ember_beacon",
+    "lightRadius": 3.6,
+    "brightRadius": 2,
+    "awakenings": {
+      "A": {
+        "id": "beacon_laser",
+        "name": "聚能光柱",
+        "description": "额外发射灼烧光束攻击范围内最近敌人。"
+      },
+      "B": {
+        "id": "beacon_network",
+        "name": "圣火网络",
+        "description": "光环范围扩至3.0格，友塔免疫禁用与熄光。"
+      }
+    }
+  },
+  {
+    "id": "forge_cannon",
+    "name": "熔炉炮台",
+    "element": "fire",
+    "attack": "splash",
+    "damage": 10,
+    "range": 2.4,
+    "cooldownTicks": 26,
+    "targeting": "first",
+    "hitsAir": false,
+    "splashRadius": 0.9,
+    "onHit": [],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      40,
+      80
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "killGrowth": {
+      "damagePerKill": 0.5,
+      "max": 25
+    },
+    "spriteKey": "tower_forge_cannon",
+    "lightRadius": 2.4,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "forge_endless",
+        "name": "无尽熔核",
+        "description": "移除击杀成长上限，每次击杀+1灯芯护盾。"
+      },
+      "B": {
+        "id": "forge_barrage",
+        "name": "余烬弹幕",
+        "description": "同时轰击3个目标并附加2层燃烧。"
+      }
+    }
+  },
+  {
+    "id": "storm_spire",
+    "name": "风暴尖塔",
+    "element": "lightning",
+    "attack": "chain",
+    "damage": 7,
+    "range": 2.8,
+    "cooldownTicks": 18,
+    "targeting": "first",
+    "hitsAir": true,
+    "chainCount": 4,
+    "chainFalloff": 0.75,
+    "chainSearchRadius": 1.8,
+    "onHit": [
+      {
+        "type": "shock",
+        "durationTicks": 40
+      }
+    ],
+    "critChance": 0.1,
+    "critMult": 2,
+    "upgradeCosts": [
+      45,
+      90
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_storm_spire",
+    "lightRadius": 2,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "spire_monarch",
+        "name": "雷暴君主",
+        "description": "充能≥10时全图链跳8敌且必暴击。"
+      },
+      "B": {
+        "id": "spire_field",
+        "name": "静电场域",
+        "description": "改为3.5格范围感电脉冲，附带高额雷伤。"
+      }
+    }
+  },
+  {
+    "id": "hex_obelisk",
+    "name": "咒印方尖",
+    "element": "none",
+    "attack": "pulse",
+    "damage": 2,
+    "range": 2.6,
+    "cooldownTicks": 19,
+    "targeting": "none",
+    "hitsAir": true,
+    "onHit": [
+      {
+        "type": "hex",
+        "stacks": 1
+      }
+    ],
+    "critChance": 0,
+    "critMult": 1,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_hex_obelisk",
+    "lightRadius": 0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "hex_night",
+        "name": "暗夜圣碑",
+        "description": "暗格中脉冲伤×3并大范围叠加2层咒印。"
+      },
+      "B": {
+        "id": "hex_chain",
+        "name": "连锁诅咒",
+        "description": "敌人咒印≥8层时自动引爆造成高额真伤。"
+      }
+    }
+  },
+  {
+    "id": "spirit_lantern",
+    "name": "灵灯",
+    "element": "none",
+    "attack": "single",
+    "damage": 8,
+    "range": 3,
+    "cooldownTicks": 18,
+    "targeting": "strongest",
+    "hitsAir": true,
+    "onHit": [],
+    "critChance": 0.1,
+    "critMult": 2,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "hexBonus": {
+      "minStacks": 3,
+      "damageMul": 2
+    },
+    "spriteKey": "tower_spirit_lantern",
+    "lightRadius": 2.2,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "spirit_reaper",
+        "name": "幽魂收割",
+        "description": "击杀≥3层咒印敌人时抽1张牌（每波限3次）。"
+      },
+      "B": {
+        "id": "spirit_twin",
+        "name": "魂火双生",
+        "description": "同时攻击最前与最高血量2名敌人。"
+      }
+    }
+  },
+  {
+    "id": "ballista_tower",
+    "name": "重弩塔",
+    "element": "physical",
+    "attack": "pierce",
+    "damage": 10,
+    "range": 3.5,
+    "cooldownTicks": 30,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [],
+    "critChance": 0.15,
+    "critMult": 2,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_ballista_tower",
+    "lightRadius": 0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "ballista_sky",
+        "name": "穿云弩炮",
+        "description": "射程+2，每穿透1名敌人伤害递增+15%。"
+      },
+      "B": {
+        "id": "ballista_stake",
+        "name": "钉桩重弩",
+        "description": "命中击退1.0格，对被阻挡目标伤害×2。"
+      }
+    }
+  },
+  {
+    "id": "repeater_tower",
+    "name": "连弩塔",
+    "element": "physical",
+    "attack": "single",
+    "damage": 4,
+    "range": 2.6,
+    "cooldownTicks": 7,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "spriteKey": "tower_repeater_tower",
+    "lightRadius": 0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "repeater_gatling",
+        "name": "加特林过载",
+        "description": "攻速提至4t下限，每10箭触发范围火焰爆炸。"
+      },
+      "B": {
+        "id": "repeater_radiant",
+        "name": "流光弹雨",
+        "description": "明亮光束内双目标散射并附加1层燃烧。"
+      }
+    }
+  },
+  {
+    "id": "prism_relay",
+    "name": "聚光折射塔",
+    "element": "fire",
+    "attack": "single",
+    "damage": 9,
+    "range": 3.2,
+    "cooldownTicks": 18,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [
+      {
+        "type": "burn",
+        "stacks": 1
+      }
+    ],
+    "critChance": 0.1,
+    "critMult": 2,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "lightRadius": 3.2,
+    "brightRadius": 1.8,
+    "awakenings": {
+      "A": {
+        "id": "prism_omni",
+        "name": "全向棱镜",
+        "description": "光照扩至4.2格（全向明亮），同时打击3名敌人。"
+      },
+      "B": {
+        "id": "prism_beam",
+        "name": "灼光聚束",
+        "description": "主光束内伤害×2.2且无视护甲。"
+      }
+    },
+    "spriteKey": "tower_prism_relay"
+  },
+  {
+    "id": "beacon_mortar",
+    "name": "照明迫击炮",
+    "element": "fire",
+    "attack": "splash",
+    "damage": 11,
+    "range": 3.6,
+    "cooldownTicks": 32,
+    "targeting": "first",
+    "hitsAir": false,
+    "splashRadius": 1.25,
+    "onHit": [
+      {
+        "type": "burn",
+        "stacks": 1
+      }
+    ],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.3,
+      "slowPctAdd": 0
+    },
+    "lightRadius": 2.2,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "mortar_flare",
+        "name": "阳炎信标",
+        "description": "落点强光扩至3.2格持续6秒，且额外附加燃烧。"
+      },
+      "B": {
+        "id": "mortar_salvo",
+        "name": "双发齐射",
+        "description": "同时炮击2名目标，溅射半径扩至1.7格。"
+      }
+    },
+    "spriteKey": "tower_beacon_mortar"
+  },
+  {
+    "id": "arc_pylon",
+    "name": "导雷尖柱",
+    "element": "lightning",
+    "attack": "chain",
+    "damage": 6,
+    "range": 2.8,
+    "cooldownTicks": 20,
+    "targeting": "first",
+    "hitsAir": true,
+    "chainCount": 2,
+    "chainFalloff": 0.8,
+    "chainSearchRadius": 1.8,
+    "onHit": [
+      {
+        "type": "shock",
+        "durationTicks": 30
+      }
+    ],
+    "critChance": 0.05,
+    "critMult": 2,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "lightRadius": 2.0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "pylon_surge",
+        "name": "涌流共振",
+        "description": "每次施法共振链跳增至4敌并额外+1充能。"
+      },
+      "B": {
+        "id": "pylon_capacitor",
+        "name": "过载储能",
+        "description": "每点充能使基础伤害+1，且暴击率+20%。"
+      }
+    },
+    "spriteKey": "tower_arc_pylon"
+  },
+  {
+    "id": "dusk_censer",
+    "name": "暮雾香炉",
+    "element": "none",
+    "attack": "pulse",
+    "damage": 5,
+    "range": 2.5,
+    "cooldownTicks": 18,
+    "targeting": "none",
+    "hitsAir": true,
+    "onHit": [
+      {
+        "type": "hex",
+        "stacks": 1
+      }
+    ],
+    "critChance": 0,
+    "critMult": 1,
+    "upgradeCosts": [
+      30,
+      60
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "lightRadius": 0,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "censer_shroud",
+        "name": "幽冥香阵",
+        "description": "暗雾内伤害×2，且脉冲附带30%减速2秒。"
+      },
+      "B": {
+        "id": "censer_bloom",
+        "name": "咒雾弥漫",
+        "description": "射程+1.0格，每次脉冲叠加2层咒印。"
+      }
+    },
+    "spriteKey": "tower_dusk_censer"
+  },
+  {
+    "id": "bastion_turret",
+    "name": "壁垒机炮",
+    "element": "physical",
+    "attack": "single",
+    "damage": 8,
+    "range": 2.8,
+    "cooldownTicks": 11,
+    "targeting": "first",
+    "hitsAir": true,
+    "onHit": [],
+    "critChance": 0.1,
+    "critMult": 2,
+    "upgradeCosts": [
+      35,
+      70
+    ],
+    "perLevel": {
+      "damageMul": 0.4,
+      "rangeAdd": 0.25,
+      "slowPctAdd": 0
+    },
+    "lightRadius": 1.5,
+    "brightRadius": 0,
+    "awakenings": {
+      "A": {
+        "id": "turret_aegis",
+        "name": "铁壁连携",
+        "description": "附近每座路障额外+12%攻速，且自身免疫封塔。"
+      },
+      "B": {
+        "id": "turret_shredder",
+        "name": "破甲重机炮",
+        "description": "无视50%护甲并同时扫射2名敌人。"
+      }
+    },
+    "spriteKey": "tower_bastion_turret"
+  }
+]

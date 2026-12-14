@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>余烬灯塔 EMBERLIGHT · 玩家数据看板</title>
+    <style>
+      :root {
+        --bg: #0e1016;
+        --panel: #161c26;
+        --border: #5a4630;
+        --gold: #ffcd75;
+        --orange: #ee8a35;
+        --cyan: #72dec2;
+        --red: #f06060;
+        --text: #ebe2cf;
+        --muted: #94b0c2;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 24px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Microsoft YaHei UI", "PingFang SC", sans-serif;
+      }
+      .wrap { max-width: 1120px; margin: 0 auto; }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      h1 { margin: 0; font-size: 22px; color: var(--gold); }
+      .sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+      .actions { display: flex; gap: 10px; align-items: center; }
+      button, a.btn {
+        background: #232c3b;
+        color: var(--text);
+        border: 1px solid var(--border);
+        padding: 8px 14px;
+        font-size: 13px;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      button:hover, a.btn:hover { border-color: var(--gold); color: var(--gold); }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        padding: 16px;
+      }
+      .card .label { font-size: 12px; color: var(--muted); }
+      .card .val { font-size: 32px; font-weight: 700; margin-top: 6px; color: var(--gold); }
+      .card.live .val { color: var(--cyan); }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+      .panel {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        padding: 16px;
+      }
+      .panel h2 {
+        margin: 0 0 12px;
+        font-size: 15px;
+        color: var(--orange);
+        border-bottom: 1px solid rgba(90, 70, 48, 0.45);
+        padding-bottom: 8px;
+      }
+      table { width: 100%; border-collapse: collapse; font-size: 13px; }
+      th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+      th { color: var(--muted); font-weight: 500; }
+      .tag-win { color: var(--cyan); }
+      .tag-loss { color: var(--red); }
+      .empty { color: var(--muted); font-size: 13px; padding: 10px 0; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div>
+          <h1>余烬灯塔 EMBERLIGHT · 玩家数据看板</h1>
+          <div class="sub" id="updated">正在拉取统计数据...</div>
+        </div>
+        <div class="actions">
+          <button id="refreshBtn">立即刷新</button>
+          <a class="btn" href="/">返回游戏</a>
+        </div>
+      </header>
+
+      <div class="cards">
+        <div class="card live">
+          <div class="label">当前实时在线（5 分钟内活跃）</div>
+          <div class="val" id="onlineNow">-</div>
+        </div>
+        <div class="card">
+          <div class="label">24 小时活跃玩家（DAU）</div>
+          <div class="val" id="dau24h">-</div>
+        </div>
+        <div class="card">
+          <div class="label">累计独立玩家（UV）</div>
+          <div class="val" id="totalPlayers">-</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h2>转化漏斗</h2>
+          <div id="funnelBox"></div>
+        </div>
+        <div class="panel">
+          <h2>守夜人热度与胜率</h2>
+          <div id="keeperBox"></div>
+        </div>
+        <div class="panel">
+          <h2>常见翻车点（战败统计）</h2>
+          <div id="deathBox"></div>
+        </div>
+        <div class="panel">
+          <h2>近 14 天日活与地区分布</h2>
+          <div id="dailyBox"></div>
+          <div id="countryBox" style="margin-top: 12px;"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>最近完结战局</h2>
+        <div id="recentBox"></div>
+      </div>
+    </div>
+
+    <script>
+      const EVENT_NAMES = {
+        session_start: '打开游戏',
+        prologue_start: '开始引导首战',
+        prologue_end: '完成引导首战',
+        run_start: '开始正式远征',
+        run_end: '完成/结束远征',
+      };
+      const KEEPER_NAMES = {
+        lamplighter: '灯匠·伊芙',
+        stormcaller: '风暴术士·卡伦',
+        mistweaver: '雾语者·墨',
+        ironwarden: '铁卫·格蕾塔',
+      };
+
+      function renderTable(headers, rows) {
+        if (!rows || rows.length === 0) return '<div class="empty">暂无记录（等待玩家游玩产生数据）</div>';
+        return (
+          '<table><thead><tr>' +
+          headers.map((h) => '<th>' + h + '</th>').join('') +
+          '</tr></thead><tbody>' +
+          rows.map((r) => '<tr>' + r.map((c) => '<td>' + c + '</td>').join('') + '</tr>').join('') +
+          '</tbody></table>'
+        );
+      }
+
+      async function loadStats() {
+        try {
+          const res = await fetch('/api/stats?t=' + Date.now());
+          const data = await res.json();
+          if (!data.ok) throw new Error('bad response');
+
+          document.getElementById('onlineNow').textContent = data.summary.onlineNow;
+          document.getElementById('dau24h').textContent = data.summary.dau24h;
+          document.getElementById('totalPlayers').textContent = data.summary.totalPlayers;
+          document.getElementById('updated').textContent =
+            '上次更新：' + new Date(data.generatedAt).toLocaleString('zh-CN') + '（每 30 秒自动刷新）';
+
+          const order = ['session_start', 'prologue_start', 'prologue_end', 'run_start', 'run_end'];
+          const fMap = new Map(data.funnel.map((x) => [x.event, x]));
+          document.getElementById('funnelBox').innerHTML = renderTable(
+            ['阶段', '独立人数', '总次数'],
+            order.map((k) => {
+              const row = fMap.get(k) || { uniq: 0, total: 0 };
+              return [EVENT_NAMES[k] || k, row.uniq, row.total];
+            }),
+          );
+
+          document.getElementById('keeperBox').innerHTML = renderTable(
+            ['守夜人', '开局', '完结', '胜率', '均时'],
+            data.keepers.map((k) => {
+              const wr = k.finishes > 0 ? Math.round((k.wins / k.finishes) * 100) + '%' : '-';
+              const mins = k.avg_sec ? Math.round(k.avg_sec / 60) + '分' : '-';
+              return [KEEPER_NAMES[k.keeper] || k.keeper, k.starts, k.finishes, wr, mins];
+            }),
+          );
+
+          document.getElementById('deathBox').innerHTML = renderTable(
+            ['章节/层', '击杀者', '次数'],
+            data.topDeaths.map((d) => ['第' + d.act + '章·第' + (d.floor + 1) + '层', d.killed_by, d.deaths]),
+          );
+
+          document.getElementById('dailyBox').innerHTML = renderTable(
+            ['日期', '活跃玩家', '事件数'],
+            data.dailyActive.map((d) => [d.day, d.players, d.events]),
+          );
+
+          document.getElementById('countryBox').innerHTML = renderTable(
+            ['国家/地区', '玩家数'],
+            data.countries.map((c) => [c.country, c.players]),
+          );
+
+          document.getElementById('recentBox').innerHTML = renderTable(
+            ['时间', '玩家', '守夜人', '进度', '结果', '时长'],
+            data.recentRuns.map((r) => {
+              const t = new Date(r.ts).toLocaleTimeString('zh-CN');
+              const win = r.result === 'won' || r.result === 'trueEnding';
+              const resTag = win
+                ? '<span class="tag-win">' + (r.result === 'trueEnding' ? '真结局通关' : '胜利') + '</span>'
+                : '<span class="tag-loss">' + (r.result === 'abandoned' ? '放弃' : '战败') + '</span>';
+              const dur = r.duration_sec ? Math.round(r.duration_sec / 60) + 'm' : '-';
+              return [
+                t,
+                r.pid,
+                KEEPER_NAMES[r.keeper] || r.keeper || '-',
+                'A' + (r.act || 1) + '-F' + ((r.floor || 0) + 1),
+                resTag,
+                dur,
+              ];
+            }),
+          );
+        } catch {
+          document.getElementById('updated').textContent = '统计接口暂不可用（请确认已绑定 D1 数据库）';
+        }
+      }
+
+      document.getElementById('refreshBtn').addEventListener('click', loadStats);
+      loadStats();
+      setInterval(loadStats, 30000);
+    </script>
+  </body>
+</html>

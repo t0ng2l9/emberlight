@@ -1,0 +1,403 @@
+[
+  {
+    "id": "first_win",
+    "name": "黎明微光",
+    "description": "首次远征胜利",
+    "condition": {
+      "kind": "winWithKeeper",
+      "keeper": "any"
+    },
+    "iconFrame": 0
+  },
+  {
+    "id": "win_lamp",
+    "name": "灯火不熄",
+    "description": "使用灯匠远征胜利",
+    "condition": {
+      "kind": "winWithKeeper",
+      "keeper": "lamplighter"
+    },
+    "iconFrame": 1
+  },
+  {
+    "id": "win_storm",
+    "name": "雷鸣海岸",
+    "description": "使用风暴术士远征胜利",
+    "condition": {
+      "kind": "winWithKeeper",
+      "keeper": "stormcaller"
+    },
+    "iconFrame": 2
+  },
+  {
+    "id": "win_mist",
+    "name": "雾中主宰",
+    "description": "使用雾语者远征胜利",
+    "condition": {
+      "kind": "winWithKeeper",
+      "keeper": "mistweaver"
+    },
+    "iconFrame": 3
+  },
+  {
+    "id": "win_iron",
+    "name": "固若金汤",
+    "description": "使用铁卫远征胜利",
+    "condition": {
+      "kind": "winWithKeeper",
+      "keeper": "ironwarden"
+    },
+    "iconFrame": 4
+  },
+  {
+    "id": "reach_act2",
+    "name": "踏入冻港",
+    "description": "抵达第二章",
+    "condition": {
+      "kind": "reachAct",
+      "act": 2
+    },
+    "iconFrame": 5
+  },
+  {
+    "id": "reach_act3",
+    "name": "深入腐林",
+    "description": "抵达第三章",
+    "condition": {
+      "kind": "reachAct",
+      "act": 3
+    },
+    "iconFrame": 6
+  },
+  {
+    "id": "reach_act4",
+    "name": "直面余烬",
+    "description": "抵达第四章",
+    "condition": {
+      "kind": "reachAct",
+      "act": 4
+    },
+    "iconFrame": 7
+  },
+  {
+    "id": "true_ending",
+    "name": "重燃灯塔",
+    "description": "达成真结局",
+    "condition": {
+      "kind": "trueEnding"
+    },
+    "iconFrame": 8
+  },
+  {
+    "id": "kill_leviathan",
+    "name": "捕鲸者",
+    "description": "击败雾鲸",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "fog_leviathan"
+    },
+    "iconFrame": 9
+  },
+  {
+    "id": "kill_captain",
+    "name": "沉船终章",
+    "description": "击败溺亡船长",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "drowned_captain"
+    },
+    "iconFrame": 10
+  },
+  {
+    "id": "kill_wyrm",
+    "name": "屠龙霜刃",
+    "description": "击败冰川巨龙",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "glacier_wyrm"
+    },
+    "iconFrame": 11
+  },
+  {
+    "id": "kill_sovereign",
+    "name": "破冬者",
+    "description": "击败凛冬君主",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "winter_sovereign"
+    },
+    "iconFrame": 12
+  },
+  {
+    "id": "kill_monarch",
+    "name": "净化腐潮",
+    "description": "击败腐殖之王",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "rot_monarch"
+    },
+    "iconFrame": 13
+  },
+  {
+    "id": "kill_mycelium",
+    "name": "断根除菌",
+    "description": "击败菌丝母体",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "mycelium_heart"
+    },
+    "iconFrame": 14
+  },
+  {
+    "id": "kill_extinguisher",
+    "name": "永夜终结",
+    "description": "击败熄灯者",
+    "condition": {
+      "kind": "defeatBoss",
+      "boss": "extinguisher"
+    },
+    "iconFrame": 15
+  },
+  {
+    "id": "asc_1",
+    "name": "初立誓约",
+    "description": "誓约 1 胜利",
+    "condition": {
+      "kind": "winAscension",
+      "level": 1,
+      "keeper": "any"
+    },
+    "iconFrame": 16
+  },
+  {
+    "id": "asc_5",
+    "name": "严峻考验",
+    "description": "誓约 5 胜利",
+    "condition": {
+      "kind": "winAscension",
+      "level": 5,
+      "keeper": "any"
+    },
+    "iconFrame": 17
+  },
+  {
+    "id": "asc_10",
+    "name": "逆风而行",
+    "description": "誓约 10 胜利",
+    "condition": {
+      "kind": "winAscension",
+      "level": 10,
+      "keeper": "any"
+    },
+    "iconFrame": 18
+  },
+  {
+    "id": "asc_15",
+    "name": "极夜行者",
+    "description": "誓约 15 胜利",
+    "condition": {
+      "kind": "winAscension",
+      "level": 15,
+      "keeper": "any"
+    },
+    "iconFrame": 19
+  },
+  {
+    "id": "asc_20",
+    "name": "誓约之巅",
+    "description": "誓约 20 胜利",
+    "condition": {
+      "kind": "winAscension",
+      "level": 20,
+      "keeper": "any"
+    },
+    "iconFrame": 20
+  },
+  {
+    "id": "thin_deck",
+    "name": "精简牌组",
+    "description": "牌组 ≤ 15 张胜利",
+    "condition": {
+      "kind": "winWithDeckAtMost",
+      "size": 15
+    },
+    "iconFrame": 21
+  },
+  {
+    "id": "thick_deck",
+    "name": "满载而归",
+    "description": "牌组 ≥ 35 张胜利",
+    "condition": {
+      "kind": "winWithDeckAtLeast",
+      "size": 35
+    },
+    "iconFrame": 22
+  },
+  {
+    "id": "relic_hoarder",
+    "name": "收藏家",
+    "description": "拥有 ≥ 12 件遗物胜利",
+    "condition": {
+      "kind": "winWithRelicsAtLeast",
+      "count": 12
+    },
+    "iconFrame": 23
+  },
+  {
+    "id": "no_rest",
+    "name": "彻夜未眠",
+    "description": "不使用篝火休息胜利",
+    "condition": {
+      "kind": "winWithoutRest"
+    },
+    "iconFrame": 24
+  },
+  {
+    "id": "no_towers",
+    "name": "禁塔挑战",
+    "description": "不打出塔牌胜利",
+    "condition": {
+      "kind": "winWithoutTowerCards"
+    },
+    "iconFrame": 25
+  },
+  {
+    "id": "full_hp",
+    "name": "毫发无损",
+    "description": "满灯芯血量胜利",
+    "condition": {
+      "kind": "winFullHp"
+    },
+    "iconFrame": 26
+  },
+  {
+    "id": "kills_500",
+    "name": "雾兽克星",
+    "description": "累计击杀 500 敌人",
+    "condition": {
+      "kind": "totalKills",
+      "count": 500
+    },
+    "iconFrame": 27
+  },
+  {
+    "id": "kills_5000",
+    "name": "海岸清道夫",
+    "description": "累计击杀 5000 敌人",
+    "condition": {
+      "kind": "totalKills",
+      "count": 5000
+    },
+    "iconFrame": 28
+  },
+  {
+    "id": "runs_10",
+    "name": "资深守夜",
+    "description": "完成 10 局远征",
+    "condition": {
+      "kind": "totalRuns",
+      "count": 10
+    },
+    "iconFrame": 29
+  },
+  {
+    "id": "battle_kills_120",
+    "name": "大丰收",
+    "description": "单场击杀 ≥ 120 敌人",
+    "condition": {
+      "kind": "killsInBattle",
+      "count": 120
+    },
+    "iconFrame": 30
+  },
+  {
+    "id": "big_hit_1000",
+    "name": "破格重击",
+    "description": "单次伤害 ≥ 1000（奖励绯红灯焰）",
+    "condition": {
+      "kind": "damageInHit",
+      "amount": 1000
+    },
+    "iconFrame": 31
+  },
+  {
+    "id": "max_charge",
+    "name": "满载雷电",
+    "description": "战斗中达到满充能",
+    "condition": {
+      "kind": "maxChargeReached"
+    },
+    "iconFrame": 32
+  },
+  {
+    "id": "hex_10",
+    "name": "厄运缠身",
+    "description": "单敌人叠加 10 层咒印",
+    "condition": {
+      "kind": "hexStacksOnEnemy",
+      "stacks": 10
+    },
+    "iconFrame": 33
+  },
+  {
+    "id": "wall_tank",
+    "name": "铜墙铁壁",
+    "description": "单场路障承伤 ≥ 500",
+    "condition": {
+      "kind": "barricadeBlockedDamage",
+      "amount": 500
+    },
+    "iconFrame": 34
+  },
+  {
+    "id": "rich_battle",
+    "name": "物资大亨",
+    "description": "单场累计获 250 物资",
+    "condition": {
+      "kind": "suppliesInBattle",
+      "amount": 250
+    },
+    "iconFrame": 35
+  },
+  {
+    "id": "account_15",
+    "name": "高塔长明",
+    "description": "灯塔达到 15 级",
+    "condition": {
+      "kind": "accountLevel",
+      "level": 15
+    },
+    "iconFrame": 36
+  },
+  {
+    "id": "account_30",
+    "name": "永恒灯塔",
+    "description": "灯塔达到 30 级",
+    "condition": {
+      "kind": "accountLevel",
+      "level": 30
+    },
+    "iconFrame": 37
+  },
+  {
+    "id": "mastery_10",
+    "name": "守夜大师",
+    "description": "任一守夜人熟练 10 级",
+    "condition": {
+      "kind": "masteryLevel",
+      "level": 10,
+      "keeper": "any"
+    },
+    "iconFrame": 38
+  },
+  {
+    "id": "daily_3",
+    "name": "每日守望",
+    "description": "完成 3 次每日雾潮",
+    "condition": {
+      "kind": "dailyCompleted",
+      "count": 3
+    },
+    "iconFrame": 39
+  }
+]

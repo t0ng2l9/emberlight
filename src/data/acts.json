@@ -1,0 +1,306 @@
+[
+  {
+    "id": "act1",
+    "index": 1,
+    "name": "雾岸",
+    "bgm": "bgm_act1",
+    "bossBgm": "bgm_boss",
+    "palette": {
+      "ground": "green",
+      "path": "yellow"
+    },
+    "baseBudget": 14,
+    "floorGrowth": 0.15,
+    "hpMul": 1,
+    "pool": [
+      {
+        "enemy": "wisp",
+        "weight": 35,
+        "minFloor": 0
+      },
+      {
+        "enemy": "crawler",
+        "weight": 25,
+        "minFloor": 0
+      },
+      {
+        "enemy": "runner",
+        "weight": 20,
+        "minFloor": 2
+      },
+      {
+        "enemy": "fog_bat",
+        "weight": 12,
+        "minFloor": 3
+      },
+      {
+        "enemy": "mire_slime",
+        "weight": 15,
+        "minFloor": 4
+      },
+      {
+        "enemy": "tide_shieldcrab",
+        "weight": 20,
+        "minFloor": 1
+      },
+      {
+        "enemy": "prism_jelly",
+        "weight": 18,
+        "minFloor": 2
+      }
+    ],
+    "elitePool": [
+      {
+        "enemy": "barnacle_hulk",
+        "weight": 50
+      },
+      {
+        "enemy": "tide_weaver",
+        "weight": 50
+      }
+    ],
+    "bosses": [
+      "fog_leviathan",
+      "drowned_captain"
+    ],
+    "normalMaps": [
+      "a1_m1",
+      "a1_m2",
+      "a1_m3",
+      "a1_m4",
+      "a1_m5",
+      "a1_m6"
+    ],
+    "bossMap": "a1_boss",
+    "events": [
+      "ev_shrine",
+      "ev_scrapyard",
+      "ev_wandering_smith",
+      "ev_fog_merchant",
+      "ev_lost_keeper",
+      "ev_tidal_chest",
+      "ev_mirror_pool"
+    ]
+  },
+  {
+    "id": "act2",
+    "index": 2,
+    "name": "冰封港",
+    "bgm": "bgm_act2",
+    "bossBgm": "bgm_boss",
+    "palette": {
+      "ground": "silver",
+      "path": "sky"
+    },
+    "baseBudget": 26,
+    "floorGrowth": 0.16,
+    "hpMul": 1.2,
+    "pool": [
+      {
+        "enemy": "frostborn",
+        "weight": 30,
+        "minFloor": 0
+      },
+      {
+        "enemy": "shellback",
+        "weight": 20,
+        "minFloor": 0
+      },
+      {
+        "enemy": "ice_hare",
+        "weight": 25,
+        "minFloor": 1
+      },
+      {
+        "enemy": "glacier_gull",
+        "weight": 18,
+        "minFloor": 2
+      },
+      {
+        "enemy": "hoarfrost_mage",
+        "weight": 15,
+        "minFloor": 4
+      },
+      {
+        "enemy": "prism_sentinel",
+        "weight": 12,
+        "minFloor": 4
+      }
+    ],
+    "elitePool": [
+      {
+        "enemy": "frost_colossus",
+        "weight": 50
+      },
+      {
+        "enemy": "blizzard_wraith",
+        "weight": 50
+      }
+    ],
+    "bosses": [
+      "glacier_wyrm",
+      "winter_sovereign"
+    ],
+    "normalMaps": [
+      "a2_m1",
+      "a2_m2",
+      "a2_m3",
+      "a2_m4",
+      "a2_m5",
+      "a2_m6"
+    ],
+    "bossMap": "a2_boss",
+    "events": [
+      "ev_shrine",
+      "ev_wandering_smith",
+      "ev_fog_merchant",
+      "ev_mirror_pool",
+      "ev_frozen_altar",
+      "ev_ice_cave",
+      "ev_frost_transmute",
+      "ev_shipwreck_vault",
+      "ev_frozen_library",
+      "ev_snow_alchemist"
+    ]
+  },
+  {
+    "id": "act3",
+    "index": 3,
+    "name": "腐殖林",
+    "bgm": "bgm_act3",
+    "bossBgm": "bgm_boss",
+    "palette": {
+      "ground": "teal",
+      "path": "purple"
+    },
+    "baseBudget": 42,
+    "floorGrowth": 0.17,
+    "hpMul": 1.55,
+    "pool": [
+      {
+        "enemy": "splitter",
+        "weight": 28,
+        "minFloor": 0
+      },
+      {
+        "enemy": "spore_walker",
+        "weight": 25,
+        "minFloor": 0
+      },
+      {
+        "enemy": "burrow_worm",
+        "weight": 22,
+        "minFloor": 1
+      },
+      {
+        "enemy": "rot_moth",
+        "weight": 18,
+        "minFloor": 2
+      },
+      {
+        "enemy": "thorn_stalker",
+        "weight": 18,
+        "minFloor": 3
+      },
+      {
+        "enemy": "eclipse_priest",
+        "weight": 12,
+        "minFloor": 4
+      }
+    ],
+    "elitePool": [
+      {
+        "enemy": "elder_treant",
+        "weight": 50
+      },
+      {
+        "enemy": "blight_hydra",
+        "weight": 50
+      }
+    ],
+    "bosses": [
+      "rot_monarch",
+      "mycelium_heart"
+    ],
+    "normalMaps": [
+      "a3_m1",
+      "a3_m2",
+      "a3_m3",
+      "a3_m4",
+      "a3_m5",
+      "a3_m6"
+    ],
+    "bossMap": "a3_boss",
+    "events": [
+      "ev_wandering_smith",
+      "ev_mirror_pool",
+      "ev_frost_transmute",
+      "ev_snow_alchemist",
+      "ev_spore_grove",
+      "ev_ancient_root",
+      "ev_dark_pact",
+      "ev_whispering_well",
+      "ev_mycelium_web"
+    ]
+  },
+  {
+    "id": "act4",
+    "index": 4,
+    "name": "余烬之心",
+    "bgm": "bgm_act4",
+    "bossBgm": "bgm_final",
+    "palette": {
+      "ground": "navy",
+      "path": "charcoal"
+    },
+    "baseBudget": 56,
+    "floorGrowth": 0.12,
+    "hpMul": 1.75,
+    "pool": [
+      {
+        "enemy": "ember_spark",
+        "weight": 35,
+        "minFloor": 0
+      },
+      {
+        "enemy": "ash_hound",
+        "weight": 35,
+        "minFloor": 0
+      },
+      {
+        "enemy": "shellback",
+        "weight": 15,
+        "minFloor": 0
+      },
+      {
+        "enemy": "rot_moth",
+        "weight": 15,
+        "minFloor": 0
+      },
+      {
+        "enemy": "eclipse_priest",
+        "weight": 16,
+        "minFloor": 0
+      },
+      {
+        "enemy": "prism_sentinel",
+        "weight": 16,
+        "minFloor": 0
+      }
+    ],
+    "elitePool": [
+      {
+        "enemy": "ember_guardian",
+        "weight": 100
+      }
+    ],
+    "bosses": [
+      "extinguisher"
+    ],
+    "normalMaps": [
+      "a4_elite"
+    ],
+    "bossMap": "a4_boss",
+    "events": []
+  }
+]

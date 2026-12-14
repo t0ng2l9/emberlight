@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "emberlight-td",
+  "compatibility_date": "2026-12-07",
+  "pages_build_output_dir": "dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "emberlight-telemetry",
+      "database_id": "8a03e909-ef28-4826-b742-759c36bb40f2"
+    }
+  ]
+}

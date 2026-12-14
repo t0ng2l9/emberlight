@@ -1,0 +1,134 @@
+[
+  {
+    "id": "spike_trap",
+    "name": "尖刺陷阱",
+    "kind": "trap",
+    "charges": 4,
+    "trigger": {
+      "damage": 23,
+      "element": "physical",
+      "applyStatus": []
+    },
+    "spriteKey": "structure_spike_trap"
+  },
+  {
+    "id": "frost_mine",
+    "name": "寒冰地雷",
+    "kind": "trap",
+    "charges": 2,
+    "trigger": {
+      "damage": 13,
+      "element": "frost",
+      "applyStatus": [
+        {
+          "type": "chill",
+          "slowPct": 0.45,
+          "durationTicks": 80
+        }
+      ]
+    },
+    "spriteKey": "structure_frost_mine"
+  },
+  {
+    "id": "hex_snare",
+    "name": "咒印套索",
+    "kind": "trap",
+    "charges": 3,
+    "trigger": {
+      "damage": 6,
+      "element": "none",
+      "applyStatus": [
+        {
+          "type": "hex",
+          "stacks": 2
+        },
+        {
+          "type": "root",
+          "durationTicks": 30
+        }
+      ]
+    },
+    "spriteKey": "structure_hex_snare"
+  },
+  {
+    "id": "miasma_pool",
+    "name": "瘴气池",
+    "kind": "trap",
+    "persistent": {
+      "intervalTicks": 20,
+      "durationTicks": 200
+    },
+    "trigger": {
+      "damage": 5,
+      "element": "none",
+      "applyStatus": [
+        {
+          "type": "hex",
+          "stacks": 1
+        }
+      ]
+    },
+    "spriteKey": "structure_miasma_pool"
+  },
+  {
+    "id": "spring_pad",
+    "name": "弹射板",
+    "kind": "trap",
+    "charges": 3,
+    "trigger": {
+      "damage": 5,
+      "element": "physical",
+      "applyStatus": [],
+      "pushBack": {
+        "distance": 2,
+        "bossMul": 0.5
+      }
+    },
+    "spriteKey": "structure_spring_pad"
+  },
+  {
+    "id": "wood_barricade",
+    "name": "木栅栏",
+    "kind": "barricade",
+    "hp": 56,
+    "thorns": 0,
+    "spriteKey": "structure_wood_barricade"
+  },
+  {
+    "id": "thorn_wall",
+    "name": "荆棘壁垒",
+    "kind": "barricade",
+    "hp": 120,
+    "thorns": 8,
+    "spriteKey": "structure_thorn_wall"
+  },
+  {
+    "id": "iron_bastion",
+    "name": "铁壁堡垒",
+    "kind": "barricade",
+    "hp": 220,
+    "thorns": 4,
+    "spriteKey": "structure_iron_bastion"
+  },
+  {
+    "id": "ember_wall",
+    "name": "余烬火墙",
+    "kind": "barricade",
+    "hp": 140,
+    "thorns": 4,
+    "blockedDamage": {
+      "damage": 6,
+      "intervalTicks": 20
+    },
+    "spriteKey": "structure_ember_wall"
+  },
+  {
+    "id": "flare_pylon",
+    "name": "照明桩",
+    "kind": "lantern",
+    "lightRadius": 3,
+    "brightRadius": 1.5,
+    "durationWaves": 2,
+    "spriteKey": "structure_flare_pylon"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "pot_energy",
+    "name": "能量合剂",
+    "description": "获得4点能量。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "gainEnergy",
+        "amount": 4
+      }
+    ],
+    "iconFrame": 0,
+    "color": "yellow",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_fire",
+    "name": "烈焰瓶",
+    "description": "区域45火伤+2层燃烧。",
+    "target": "point",
+    "effects": [
+      {
+        "kind": "areaDamage",
+        "damage": 45,
+        "element": "fire",
+        "radius": 1.8,
+        "applyStatus": {
+          "type": "burn",
+          "stacks": 2
+        }
+      }
+    ],
+    "iconFrame": 1,
+    "color": "orange",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_frost",
+    "name": "寒冰瓶",
+    "description": "全场强力冰冻5秒。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "applyStatusAll",
+        "status": {
+          "type": "chill",
+          "slowPct": 0.5,
+          "durationTicks": 100
+        }
+      }
+    ],
+    "iconFrame": 2,
+    "color": "cyan",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_shield",
+    "name": "铁壁药水",
+    "description": "获得10点本场护盾。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "shieldCore",
+        "amount": 10
+      }
+    ],
+    "iconFrame": 3,
+    "color": "silver",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_supplies",
+    "name": "物资包",
+    "description": "获得45点战场物资。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "gainSupplies",
+        "amount": 45
+      }
+    ],
+    "iconFrame": 4,
+    "color": "lime",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_heal",
+    "name": "灯油药膏",
+    "description": "恢复8点灯芯生命。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "healCore",
+        "amount": 8
+      }
+    ],
+    "iconFrame": 5,
+    "color": "red",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_upgrade",
+    "name": "锻造锤",
+    "description": "免费将目标塔升1级。",
+    "target": "tower",
+    "effects": [
+      {
+        "kind": "upgradeTower"
+      }
+    ],
+    "iconFrame": 6,
+    "color": "orange",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_charge",
+    "name": "雷电瓶",
+    "description": "获得5点充能。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "gainCharge",
+        "amount": 5
+      }
+    ],
+    "iconFrame": 7,
+    "color": "sky",
+    "unlock": {
+      "type": "default"
+    }
+  },
+  {
+    "id": "pot_draw",
+    "name": "灵感药水",
+    "description": "抽3张牌。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "drawCards",
+        "count": 3
+      }
+    ],
+    "iconFrame": 8,
+    "color": "blue",
+    "unlock": {
+      "type": "account",
+      "level": 4
+    }
+  },
+  {
+    "id": "pot_haste",
+    "name": "急速合剂",
+    "description": "全塔攻速+67%持续8秒。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "tempBuff",
+        "stat": "towerCooldownMul",
+        "value": 0.6,
+        "durationTicks": 160
+      }
+    ],
+    "iconFrame": 9,
+    "color": "yellow",
+    "unlock": {
+      "type": "account",
+      "level": 8
+    }
+  },
+  {
+    "id": "pot_hex",
+    "name": "咒毒瓶",
+    "description": "区域施加4层咒印。",
+    "target": "point",
+    "effects": [
+      {
+        "kind": "areaStatus",
+        "radius": 2.2,
+        "status": {
+          "type": "hex",
+          "stacks": 4
+        }
+      }
+    ],
+    "iconFrame": 10,
+    "color": "purple",
+    "unlock": {
+      "type": "account",
+      "level": 10
+    }
+  },
+  {
+    "id": "pot_rewind",
+    "name": "退潮瓶",
+    "description": "全场敌人击退2.5格。",
+    "target": "none",
+    "effects": [
+      {
+        "kind": "pushBack",
+        "radius": 0,
+        "distance": 2.5,
+        "bossMul": 0.5
+      }
+    ],
+    "iconFrame": 11,
+    "color": "teal",
+    "unlock": {
+      "type": "account",
+      "level": 12
+    }
+  }
+]
